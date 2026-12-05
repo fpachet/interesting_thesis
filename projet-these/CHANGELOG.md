@@ -4,6 +4,18 @@ Ce fichier décrit les changements de fond entre les versions archivées. Les
 corrections locales restent visibles dans Git mais ne justifient pas seules une
 nouvelle version.
 
+## Version 16 - 5 décembre 2026
+
+- ajout, dans les deux langues, d'une section sur la distinction de Valéry entre
+  ce qui intéresse et ce qui importe, avec la référence de Pietra et les deux
+  repères de pagination des *Œuvres* à vérifier sur l'imprimé.
+- rapprochement de la critique de la captation dans *La liberté de l'esprit*
+  avec les deux régimes de travail de la *Première leçon du cours de poétique*.
+- articulation de la distinction avec *Honey Pie*, l'intérêt qui se forme dans
+  une tâche entreprise par devoir et le cas d'une construction vécue comme
+  ennuyeuse.
+- archivage des deux sources et de la bibliographie V16.
+
 ## Version 15 - 8 septembre 2026
 
 - intégration de l'essai court approuvé « Honey Pie : une note qui fait question »

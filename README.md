@@ -36,8 +36,8 @@ réellement inventive mais sans intérêt éprouvé. Le futur manuscrit « thès
 l'état présent » est demandé et inscrit au plan, mais sa rédaction est différée.
 
 Une idée nouvelle n'entraîne plus une mise à jour de tous les documents. La
-[Défense](docs/defense-concept-interessant.md) porte l'état conceptuel post-V15 ;
-le projet français et sa traduction anglaise restent pour l'instant en V15.
+[Défense](docs/defense-concept-interessant.md) porte l'état conceptuel courant.
+Le projet français et sa traduction anglaise intègrent Valéry en V16.
 Les ajouts du 28 septembre portent sur le conditionnement en IA générative,
 l’intérêt spontané et le [cas Lassalle](docs/notes/agnes-lassalle-reportage-cinema.md),
 avec sa chanson, son interprétation et la vérification sonore encore ouverte.
@@ -91,9 +91,9 @@ Les PDF initiaux français et anglais, respectivement
 [`input/Project philosophy thesis.pdf`](input/Project%20philosophy%20thesis.pdf),
 constituent la version 1 du projet. Ils sont conservés dans
 `projet-these/versions/`. Les deux fichiers de travail bilingues portent
-actuellement la version 15 et partagent la bibliographie canonique. Cette version
-intègre l'essai court sur *Honey Pie*. Les développements ultérieurs sont conservés
-dans la Défense et signalés dans le plan jusqu'à leur intégration à une prochaine version.
+actuellement la version 16 et partagent la bibliographie canonique. La V16 relie
+la distinction de Valéry entre intérêt et importance à l'essai sur *Honey Pie*
+introduit en V15. La Défense et le plan conservent les autres développements à intégrer.
 
 Lorsqu'une nouvelle étape intellectuelle est prête à être archivée :
 

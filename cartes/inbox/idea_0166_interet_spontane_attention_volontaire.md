@@ -12,6 +12,12 @@ sources:
 source_notes:
   - "Discussion avec l'auteur du 28 septembre 2026 : intérêt spontané, effort d'attention envers son enfant, exemples ordinaires et musicaux."
   - "Honey Pie : témoignage et analyse déjà consignés ; Michelle est un exemple proposé dont le passage et l'expérience restent à préciser."
+  - "Valéry, Première leçon du cours de poétique, p. 14–15 du PDF de l'UQAM. Pour la formule du tome II des Œuvres, voir Pietra, p. 101 (renvoi à la p. 1521) et l'index de deux exemplaires HathiTrust (p. 1519)."
+references:
+  - valery1944premierelecon
+  - valery1960oeuvres2
+  - pietra2004interesse
+  - sunaba2012oeuvres
 tags:
   - interessant
   - interescence
@@ -52,6 +58,22 @@ formation peut préparer une saisie apparemment immédiate : spontané ne signif
 sans histoire. Le « fit » proposé par l'auteur désigne cet ajustement entre ce que
 la rencontre ouvre et ce que le sujet peut en éprouver ou construire (`idea_0084`).
 L'énigme en est un cas fort ; elle n'a pas à être déjà formulée (`idea_0160`).
+
+## Valéry et ce qui fait poursuivre le travail
+
+La distinction entre ce qui m'intéresse et ce qui m'importe aide à comprendre qu'on
+puisse commencer par devoir, puis continuer pour une question découverte en cours de
+route. La *Première leçon du cours de poétique* décrit aussi le cas où la tâche
+elle-même donne envie de poursuivre. La thèse y reconnaît une possibilité naturelle
+de l'esprit de concentrer son attention et de soutenir un travail d'exploration.
+Le poids qu'une activité a pour le sujet et sa capacité à l'engager dans ce travail
+peuvent varier indépendamment. [Défense, § 2.6](../../docs/defense-concept-interessant.md#valéry-et-le-travail-de-lattention).
+
+Le plaisir de penser que Valéry décrit dans un fragment voisin invite à examiner
+ce qui soutient l'effort au cours même de l'activité. Une recherche peut faire
+apparaître un motif de poursuivre que le sujet découvre en travaillant. Les raisons
+de donner la priorité à cette recherche relèvent aussi de ses autres engagements.
+[Passages repérés](../../docs/notes/interet-spontane-volonte-exemples.md#pagination-et-voisinage-du-fragment).
 
 ## Le parent et son enfant
 

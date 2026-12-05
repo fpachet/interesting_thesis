@@ -1,0 +1,1381 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{enumitem}
+\usepackage[autostyle]{csquotes}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{amsmath}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=12,pagetracker=false]{biblatex}
+\addbibresource{../bibliographie/references.bib}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlist[itemize]{leftmargin=1.5em,itemsep=0.35em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.5em,topsep=0.4em}
+
+\newcommand{\projectversion}{16}
+\newcommand{\projectdate}{5 décembre 2026}
+
+\title{L'émergence de l'intéressant\\
+\large Naissance des idées, compréhension et singularité des formes}
+\author{François Pachet}
+\date{Projet de thèse -- version \projectversion\\\small \projectdate}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Ce projet étudie l'intéressant comme objet philosophique. Il part
+d'une expérience ordinaire que l'on peine à décrire : une idée surgit, un
+passage retient l'attention et nous pousse à le relire ou à le réécouter pour
+comprendre ce qui nous a arrêtés. L'hypothèse centrale est
+simple : est intéressant, pour un sujet, ce qui déclenche chez lui un processus
+de construction. Le sujet commence alors à
+distinguer, questionner, relier, modéliser, essayer ou produire autrement.
+L'intéressant ne désigne ni une qualité intrinsèque de la forme ni un état
+mental supplémentaire, mais le pouvoir relationnel d'une rencontre. Le
+néologisme \emph{intérescence} nommera la dynamique ainsi déclenchée, de la
+rupture d'indifférence au moment où le sujet abandonne, recommence à construire
+ou transmet ce qu'il a construit. La thèse en recherchera la généalogie, en dégagera les propriétés,
+puis l'étudiera dans cinq domaines : la musique,
+l'intelligence artificielle, la créativité, la philosophie et la littérature.
+Son noyau constructif sera situé dans le prolongement direct de Christian
+Garve, sans lui attribuer les prolongements proposés ici : l'énigme, les prises
+contrôlables, l'épluchage, la récursivité et les régimes sociaux de difficulté.
+Un projet de traduction française intégrale de son essai, conduit avec
+Christian Berner pour les éditions Vrin, accompagnera cette enquête.
+La faible place accordée à cette théorie dans la tradition philosophique sera
+expliquée par le déclassement de la \emph{Popularphilosophie}, par ses reprises
+esthétique, romantique et morale, puis par sa dispersion entre les sciences du psychisme.
+Sa dimension réflexive sera décisive : le concept de l'intéressant peut
+lui-même devenir intéressant et transformer le sujet qui tente de le saisir.
+\end{abstract}
+
+\section{Origine, question et objectif}
+
+Ce travail est issu d'une pratique constructiviste et empirique de la recherche
+en intelligence artificielle. J'ai passé quarante ans à construire des systèmes
+pour générer, transformer ou accompagner des musiques et des textes. Le projet
+doctoral ne consiste pas à résumer ces travaux ni à leur donner après coup une
+unité philosophique artificielle. Il part d'une question personnelle :
+\emph{comprendre ce que je fais} lorsque je construis un système, reconnais une
+solution, élimine une production correcte mais sans intérêt, ou m'arrête devant
+une forme qui semble s'imposer.
+
+La question directrice est la suivante :
+
+\begin{quote}
+Dans quelles conditions un objet déclenche-t-il chez un sujet un processus de
+construction ? Comment ce processus se poursuit-il, s'épuise-t-il ou se
+transforme-t-il ?
+\end{quote}
+
+Une chanson, une démonstration, une phrase ou une idée peut retenir l'attention
+de manière disproportionnée, provoquer des comparaisons, donner envie de la
+relire ou de la réécouter et susciter des variations. Cet effet ne se réduit ni à la nouveauté brute, puisque l'aléatoire
+surprend sans nécessairement intéresser, ni à la beauté, puisqu'une forme
+familière peut demeurer belle tout en étant devenue prévisible, ni à la
+popularité, ni à une préférence subjective entendue comme donnée sans histoire.
+
+Le travail suivra trois étapes. Il situera d'abord l'intéressant parmi des
+notions voisines. Il en donnera ensuite une définition assez précise pour
+distinguer des cas et construire des contre-exemples. Il montrera enfin ce que
+ce concept permet de comprendre
+dans des pratiques effectives, sans convertir automatiquement un résultat
+scientifique ou une expérience personnelle en preuve philosophique.
+
+\part{Constituer l'intéressant comme problème philosophique}
+
+\section{Un mot déjà divisé}
+
+L'adjectif \emph{intéressant} appartient à une famille lexicale dont
+l'ambivalence précède toute élaboration philosophique. Le français
+\emph{intérêt} adapte dès le XIII\textsuperscript{e} siècle le latin
+\emph{interest}, forme impersonnelle de \emph{interesse} : « il importe », mais
+aussi, plus littéralement, « il y a une différence ». La substantivation
+médiévale d'\emph{interesse} a notamment désigné le dédommagement dû pour un
+préjudice ou la rupture d'un contrat ; cette histoire conduit au sens financier
+du profit tiré d'une somme prêtée
+\parencite{academie2026interet,cnrtl2026interet}. \emph{Intéresser} et
+\emph{intéressant} ne sont donc pas issus d'un pur vocabulaire de la curiosité :
+ils héritent aussi de ce qui importe à quelqu'un, le concerne ou engage son
+avantage.
+
+Le français courant conserve ensemble ces régimes. Une personne peut
+\emph{porter intérêt} à une question, \emph{avoir intérêt} à agir, défendre
+\emph{ses intérêts}, prêter \emph{à intérêt} ou être dite \emph{intéressée},
+mot qui hésite entre l'engagement attentif et la recherche d'un bénéfice propre.
+Inversement, \emph{désintéressé} est morphologiquement négatif mais souvent
+moralement laudatif. Il ne s'agit pas d'homonymes accidentels : dans chaque cas,
+quelque chose compte pour un sujet, mais ce « compter » peut désigner une prise
+attentionnelle, un enjeu pratique, un avantage ou une valeur monétaire. Une
+théorie de l'intéressant devra par conséquent préciser le type d'intérêt qu'elle
+mobilise au lieu de laisser circuler silencieusement ces sens.
+
+L'anglais \emph{interesting} ajoute une ambiguïté pragmatique à cette polysémie.
+Pris littéralement, le mot attribue à son objet le pouvoir de retenir
+l'attention. Mais, dans un échange, \emph{That's interesting} peut, selon la
+prosodie et le contexte, marquer la surprise ou la perplexité, suspendre
+l'assentiment, atténuer un désaccord, voire clore poliment une conversation qui
+ennuie. La tradition anglophone de l'\emph{understatement}, particulièrement
+associée à l'anglais britannique, autorise ainsi un énoncé apparemment positif
+à communiquer une réserve ou une dénégation indirecte
+\parencite[29--30]{wierzbicka2006english}. Cet emploi n'ajoute pas un sens
+lexical stable : il montre précisément que déclarer une chose
+\emph{interesting} ne prouve pas que l'activité caractéristique de l'intérêt
+soit effectivement engagée.
+
+\section{Un angle mort plutôt qu'une absence}
+
+La philosophie n'a pas simplement ignoré l'intéressant. Elle a traité sous
+d'autres noms plusieurs de ses dimensions : accès à l'intelligible chez Platon
+et Aristote
+\parencite{platon2016republique,platon1995theetete,aristote1991metaphysique,aristote2005seconds};
+intuition et évidence chez Descartes et Spinoza
+\parencite{descartes2002regles,descartes1992meditations,spinoza1966ethique};
+jugement chez Kant \parencite{kant2001raison,kant1993juger}; invention et
+reconfiguration des problèmes chez Peirce, Poincaré, Hadamard, Bachelard et
+Valéry
+\parencite{peirce1955writings,poincare1908science,hadamard1959invention,bachelard1999formation,valery1973cahiers};
+mémoire, durée et constitution temporelle du sens chez Bergson, Husserl et
+Merleau-Ponty
+\parencite{bergson2013evolution,bergson2013pensee,husserl1970experience,husserl1957logique,merleau1945phenomenologie};
+changement d'aspect chez Wittgenstein \parencite{wittgenstein2004recherches};
+symbolisation, différence et répétition chez Goodman et Deleuze
+\parencite{goodman1976languages,deleuze1968difference}.
+
+Le problème n'est donc pas l'absence du mot, mais la dispersion de ses fonctions.
+Le vrai évalue la validité d'une proposition ;
+le beau un certain régime du jugement esthétique ; le plaisir une tonalité de
+l'expérience ; la surprise un écart à l'attente ; la curiosité une orientation
+vers la réponse à une question déterminée ; la pertinence un rapport à une question ou à
+un but ; la préférence un ordre de choix. Chacun de ces concepts saisit une
+dimension réelle. Aucun n'explique à lui seul pourquoi une forme correcte,
+intelligible, vraie ou agréable déclenche chez un sujet une activité qui
+transforme ses représentations et ses possibilités d'action.
+
+Cette dernière formulation ne doit toutefois pas effacer un contre-exemple
+historique décisif. Garve ne se contente pas d'approcher l'intéressant sous un
+autre nom : il en propose en 1779 une théorie explicite de l'attention, de la
+lacune et de l'activité des représentations. L'angle mort porte donc moins sur
+l'existence du mécanisme que sur le peu de reprises et de discussions qu'il a
+suscitées dans la tradition philosophique.
+
+L'intéressant pourrait nommer ce qui sélectionne une forme et met le sujet en
+activité. Il aide à comparer les notions voisines sans les remplacer. On peut
+aimer un morceau sans le trouver intéressant, être
+surpris sans acquérir de prise nouvelle, reconnaître une proposition vraie sans
+juger utile de la poursuivre, ou être mobilisé par un objet pénible et
+moralement condamnable.
+
+\section{État de l'art et programme de lecture}
+
+\subsection{Garve : un antécédent direct de l'hypothèse constructive}
+
+La lecture directe de l'essai de Christian Garve, \emph{Einige Gedanken über
+das Interessirende}, établit un premier résultat de la généalogie
+\parencite[253--274, 313--317]{garve1779interessirende}. L'intéressant y désigne
+la manière dont un objet fixe l'attention sans effort volontaire, par une
+attraction douce liée au plaisir et au rapport de l'objet avec l'état antérieur
+du sujet. Cette attention est prospective : elle se porte déjà vers la suite de
+la série et demeure active tant que son issue conserve une part d'obscurité.
+
+Garve va au-delà d'une économie de l'attention. Une explication ne devient
+intéressante que si le sujet a auparavant éprouvé, au moins obscurément, la
+difficulté qu'elle résout. L'idée nouvelle éclaire des pensées déjà possédées
+mais incomplètes, répare un manque rencontré dans une opération ou se construit
+depuis des matériaux antérieurement présents. Lorsque l'issue devient certaine,
+l'activité diminue. Lacune aperçue, dépendance à l'histoire du sujet,
+continuation désirée, construction et auto-extinction locale forment ainsi un
+noyau remarquablement proche de l'hypothèse centrale de cette thèse.
+
+La reconstruction historique de \textcite{nannini2018garve} et le lexique de
+\textcite{nannini2018interesting} ont guidé ce retour au texte primaire sans s'y
+substituer. La définition constructive ne sera donc pas présentée comme une
+découverte ex nihilo. Son apport devra résider dans la systématisation du
+mécanisme, la définition de prises contrôlables, la distinction entre lacune,
+énigme, problème et contrainte, l'analyse de l'épuisement et de la relance, la
+généralisation de la réception à la création et l'explicitation de sa
+récursivité.
+
+Ce travail donnera aussi lieu à un projet éditorial mené avec Christian Berner
+pour les éditions Vrin : une traduction française intégrale de l'essai de
+Garve, accompagnée d'une introduction et de notes. Traduire ce texte fait partie
+de la recherche elle-même, car le vocabulaire de l'intérêt, de l'attention, de
+la lacune et de l'activité mentale engage directement l'interprétation du
+mécanisme.
+
+\subsection{Pourquoi Garve n'a-t-il pas fait école ?}
+
+L'oubli relatif de l'essai ne démontre pas la stérilité philosophique de son
+objet. Il invite plutôt à étudier un échec de programme : la philosophie
+empirique, publique et essayistique qui avait rendu la question formulable a
+perdu son autorité, tandis que les fonctions de l'intéressant ont été capturées
+et redistribuées. L'objet a pu survivre sans concept commun, et le mot survivre
+sans conserver l'unité de l'objet.
+
+Un premier mécanisme est la défaite de la \emph{Popularphilosophie}. Garve
+considérait la communication avec le public et l'utilité de la philosophie comme
+des exigences intellectuelles ; ces valeurs ont été progressivement exclues par
+une culture opposant la gravité du travail philosophique à son accessibilité
+\parencite{thompson2018garve}. Son approche descriptive de la vie et de l'action
+est ainsi restée dans l'ombre de la philosophie transcendantale kantienne
+\parencite{bachmannmedick2008anziehungskraft}. Une relation changeante entre un
+objet, l'histoire d'un sujet et une activité naissante se laisse mieux étudier
+par des essais, des cas et des distinctions locales que par un grand système.
+
+Un deuxième mécanisme est une double capture esthétique. La problématique
+kantienne attire le vocabulaire de l'intérêt vers le désintéressement et la
+pureté du jugement de goût \parencite{kant1993juger}. Schlegel promeut ensuite
+l'intéressant comme caractère de la poésie moderne, individuelle, inachevée et
+perfectible, par opposition à la beauté objective de la poésie antique
+\parencite{schlegel2001study,nannini2018interesting}. Ces déplacements conservent
+des dimensions réelles --- participation du sujet, attente, désir de suite,
+historicité --- mais tendent à recouvrir la question plus générale de Garve :
+comment une représentation cesse-t-elle d'être indifférente et met-elle le sujet
+en activité ? L'esthétique offre ici un terrain privilégié, mais elle n'épuise
+pas la question de l'intéressant.
+
+Une troisième capture est morale. Garve examine les passions qu'il serait utile
+de susciter et la puissance formatrice de la poésie, mais son annexe de 1779
+distingue explicitement cette question de l'étude de la nature de
+l'intéressant. Il faudra donc séparer la genèse descriptive de l'attention, sa
+modulation par l'approbation et la sympathie, et la destination normative qu'une
+société souhaite lui donner. Cette séparation permet de décrire le phénomène
+sans décider d'avance de sa valeur, tout en maintenant la responsabilité de
+ceux qui organisent l'attention.
+
+Le déplacement hors de l'esthétique conduit vers une fonction plus fondamentale
+du psychisme. La hiérarchie de prépotence de \textcite{maslow1943motivation}
+montre qu'un besoin dominant peut réorganiser la perception, la mémoire et
+l'intelligence, jusqu'à faire disparaître les autres intérêts, puis que sa
+satisfaction libère de nouvelles motivations. L'intéressant ne sera pas ajouté
+comme un étage de la pyramide. Il désigne plutôt la manière dont quelque chose
+devient momentanément prioritaire et appelle une activité à poursuivre. L'ennui
+signale symétriquement la difficulté du
+psychisme à trouver une prise justifiant cette continuation. Maslow n'a d'ailleurs
+pas dessiné la pyramide qui lui est communément attribuée ; cette visualisation
+ultérieure rigidifie une théorie qui admettait recouvrements, exceptions et
+renversements \parencite{bridgman2019maslow}.
+
+Enfin, le progrès des disciplines a pu disperser le mécanisme entre attention,
+curiosité, motivation, apprentissage, ennui, suspense, préférence et engagement.
+Cette spécialisation n'est pas un appauvrissement en elle-même ; elle devient un
+problème lorsque chaque découpage fait oublier la relation temporelle complète.
+L'analogie avec la mathématisation prématurée de \textcite{russell1995rationality}
+est méthodologique : un gain de précision peut éloigner les résultats du problème
+initial. La formule orale selon laquelle les parties intéressantes ont été
+« définies au dehors », retranscrite par \textcite{pachet1997representation}, ne
+figure pas dans l'article publié et n'établit pas une filiation historique
+entre Russell et Garve. Elle avertit la présente thèse contre une théorie qui
+réussirait à définir une grandeur après avoir supprimé le phénomène qu'elle
+voulait expliquer.
+
+Plusieurs causes peuvent donc expliquer cet oubli. La recherche devra les
+établir, reconstituer la réception de Garve, suivre le passage de
+\emph{das Interessierende} à \emph{das Interessante}, comparer les histoires de
+l'esthétique et cartographier la migration du problème vers les sciences du
+psychisme. Il faudra, pour chaque cause, distinguer les preuves de réception des
+reconstructions rétrospectives proposées par la thèse.
+
+\subsection{Une théorie rarement reprise}
+
+La généalogie devra encore examiner l'opposition de l'intéressant au beau et son
+rapport à la modernité chez Friedrich Schlegel, l'essai \emph{Ueber das
+Interessante} de Schopenhauer, le rapport entre ennui, variation et
+\emph{det Interessante} chez Kierkegaard, ainsi que l'articulation de
+l'intéressant et du vrai chez Whitehead.
+
+Au XX\textsuperscript{e} et au XXI\textsuperscript{e} siècles, quelques travaux
+ont directement tenté de conceptualiser l'intéressant. Stace, Kolnai et Ngai en
+ont analysé la valeur esthétique, la faiblesse apparente et la circulation
+discursive
+\parencite{stace1944interestingness,kolnai1964concept,ngai2008merely,ngai2012categories}.
+\textcite{epstein2009interesting} insiste sur sa structure transdisciplinaire et
+\textcite{grimm2011interesting} sur sa valeur épistémique pour la sélection des
+questions. Ces textes empêchent de revendiquer trop vite la découverte d'un
+continent vierge. Ils montrent plutôt que l'intéressant est bien présent, mais
+que ces travaux restent dispersés, sans théorie commune comparable à celles du
+vrai ou du beau.
+
+Un article contemporain impose désormais un interlocuteur plus direct.
+\textcite{vazard2026inquiry} distingue la curiosité, dirigée vers une question
+dont la réponse oriente l'enquête, et l'intérêt, dirigé vers un objet, un fait ou
+un domaine par une attention soutenue, large et exploratoire. L'intérêt peut
+ainsi précéder les questions qu'il contribuera à faire apparaître. Vazard
+l'analyse en outre comme un sentiment de valeur : l'objet est éprouvé comme
+méritant cette attention, de façon ajustée ou non. Cette proposition confirme
+la fonction prospective de l'intéressant, mais corrige une définition
+constructive trop finalisée : au commencement, le sujet peut ne pas encore
+savoir quel aspect explorer ni quelle prise rechercher.
+
+Toutes les sources n'auront pas le même statut. Une notice bibliographique
+vérifiée, un passage repéré, un texte effectivement lu et une interprétation
+intégrée à l'argumentation ne représentent pas le même degré de connaissance.
+Les sources déjà lues peuvent soutenir le texte ; les autres
+forment un programme explicite de lecture et de vérification. Cette distinction
+évite de transformer une suggestion bibliographique en autorité acquise.
+
+\section{Le risque de substitution de cible}
+
+La science dispose d'instruments puissants pour rendre un problème traitable :
+définition opératoire, décomposition, contrôle des variables, répétabilité,
+normalisation, moyenne, benchmark et optimisation. Mais ces instruments tendent
+aussi à remplacer silencieusement le problème initial par un substitut plus
+stable. « Produire quelque chose d'intéressant » devient alors produire quelque
+chose de syntaxiquement correct, de sémantiquement cohérent, de probable dans un
+corpus, de surprenant ou de conforme à des contraintes.
+
+Il existe donc un \emph{risque de substitution de cible}. Les chercheurs n'ont
+pas pour autant une intention hostile, et l'argument n'est pas antiscientifique.
+La difficulté tient à la nature relationnelle, historique et
+transformatrice du phénomène : le rendre mesurable peut neutraliser la relation,
+l'histoire et la transformation qui le constituent lorsque l'indicateur est
+traité comme la définition complète de la cible. L'avertissement contre la
+mathématisation prématurée
+\parencite{russell1995rationality,russell1995awardlecture} est ici un cas
+directeur.
+
+Chaque mesure devra donc être traitée comme une hypothèse locale. Une
+formalisation réussie ne doit pas seulement rendre le problème soluble ; elle
+doit expliciter ce qu'elle préserve de la question et ce qu'elle abandonne. La
+thèse recherchera ainsi une formalisation réflexive, capable de conserver ses
+résidus au lieu de les déclarer sans importance.
+
+La substitution peut également intervenir après une formalisation correcte de
+la cible. \emph{Hidden Biases in Conditioning Autoregressive Models} distingue
+la distribution conditionnelle exacte de celle que produit effectivement une
+procédure tractable \parencite{pachet2026biases}. Dans la classe générale
+étudiée, le MAP exact est NP-difficile et la normalisation conditionnelle exacte
+est \#P-difficile ; greedy, top-k, top-p ou beam search peuvent en outre perdre
+des solutions valides. Il faut donc séparer la cible, l'indicateur et la
+procédure : pression de tractabilité et approximation opératoire peuvent changer
+les poids ou le support avant même que l'on oublie cette divergence.
+
+La parcimonie tonale fournit un cas positif complémentaire
+\parencite{pachet2026tonalparsimony}. Elle minimise d'abord les changements de
+tonalité, puis le nombre de centres distincts, mais conserve deux cas
+d'anti-compression où une analyse plus compacte efface une excursion mineure ou
+des toniques locales intentionnellement distinctes. Le résidu n'est pas déclaré
+extérieur au problème : il indique où la fonction objectif ou le modèle local
+doivent être enrichis. Une formalisation réflexive n'abandonne donc pas le
+calcul ; elle maintient visible le point où sa réussite locale cesse de préserver
+la différence pertinente.
+
+\part{Construire le concept}
+
+\section{Définition relationnelle et constructive}
+
+Le noyau de la thèse peut être formulé sans faire entrer ses conséquences dans
+sa définition :
+
+\begin{quote}
+\textbf{Est intéressant, pour un sujet, ce qui déclenche chez lui un processus
+de construction.}
+\end{quote}
+
+Construire ne signifie pas nécessairement fabriquer un objet. Le sujet construit
+lorsqu'il modifie sa manière de percevoir, de questionner, de comprendre ou
+d'agir : il fait une distinction, formule une question, relie des éléments,
+élabore une hypothèse ou un modèle, essaie une variation, produit une forme ou
+invente une opération. La simple exécution d'une procédure déjà maîtrisée ne
+suffit pas. Il faut que la rencontre transforme, même localement, l'activité en
+cours ou ses possibilités de continuation.
+
+Un signe possible de ce basculement est l'apparition de la question
+« comment ça marche ? ». Elle ne remplace pas nécessairement « j'aime,
+j'adore, je déteste » : elle ouvre un autre rapport à l'objet, fait
+d'explorations et d'essais. La question peut rester tacite et émerger d'une
+attention d'abord sans problème déterminé. Le cas de \emph{Honey Pie}
+(section~\ref{sec:honey-pie}) donnera un premier parcours concret de cette
+différence entre appréciation et construction.
+
+Cette définition porte sur le déclenchement, non sur la réussite. Le processus
+peut être bref, échouer, s'égarer, épuiser son objet ou conduire à une prise
+nouvelle. Son résultat ne doit donc pas être réintroduit dans la définition
+comme une promesse vague. L'enquête devra en revanche distinguer les
+constructions fécondes, contrôlables ou transmissibles des fascinations qui ne
+produisent aucune capacité nouvelle.
+
+L'intéressant demeure relationnel. Une même forme peut déclencher une
+construction chez un sujet et laisser un autre indifférent, ou perdre ce pouvoir
+pour le même sujet après apprentissage. La relation minimale peut être notée
+\[
+  I(F,S\mid H,t),
+\]
+où \(F\) désigne la forme rencontrée, \(S\) le sujet, \(H\) l'horizon social,
+culturel et technique, et \(t\) le moment de la rencontre. Cette notation ne
+complique pas la définition ; elle indique les variables dont dépend le pouvoir
+déclencheur. L'attention, la curiosité et les émotions sont des manifestations
+possibles du processus dans le sujet, non des synonymes de l'intéressant.
+
+\subsection{Ce qui intéresse et ce qui importe}
+
+\enquote{Ce qui m'intéresse le plus n'est pas du tout ce qui m'importe le plus},
+écrit Valéry dans un passage cité par \textcite[101]{pietra2004interesse}.\footnote{Pietra
+renvoie au tome II des \emph{Œuvres} \parencite[1521]{valery1960oeuvres2}. Les index de
+deux exemplaires numérisés situent la phrase p.~1519. La pagination imprimée et le
+contexte immédiat restent à vérifier.}
+Une nouveauté peut accaparer l'attention et détourner le sujet d'une recherche
+à laquelle il tient. Dans \emph{La liberté de l'esprit}, Valéry prend pour
+exemple les nouvelles de la presse, dont l'attrait immédiat peut absorber le
+temps et l'attention qu'exigerait la lecture d'un livre
+\parencite{valery1945liberteesprit}.
+
+Dans la \emph{Première leçon du cours de poétique}, Valéry décrit deux façons
+de travailler sur une page qu'on doit écrire ou qu'on veut comprendre. Parfois
+la tâche même incite à la poursuivre. Parfois tenir la direction demande un
+effort croissant et des raisons de continuer qui s'éloignent de l'objet
+\parencite[14--15 du PDF]{valery1944premierelecon}.
+
+L'intérêt manifeste une possibilité naturelle de l'esprit de concentrer son
+attention sur quelque chose et d'y trouver de quoi soutenir un travail. Dans
+\emph{Honey Pie} (section~\ref{sec:honey-pie}), la surprise harmonique conduit
+à chercher les accords à la guitare et à réécouter le morceau autrement. Un
+travail engagé par devoir peut aussi devenir intéressant lorsqu'une difficulté
+fait naître une question que le sujet reprend de lui-même. Ce qui compte pour
+lui lui donne une raison de s'y consacrer. Ce qu'il découvre en travaillant
+peut lui donner une raison de poursuivre.
+
+Ces deux raisons peuvent diverger. Une analyse entreprise par obligation peut
+produire des distinctions nouvelles tout en restant ennuyeuse. Ce cas met à
+l'épreuve l'idée qu'une construction déclenchée rend toujours la rencontre
+intéressante pour le sujet.
+
+\subsection{De l'objet à la réification}
+
+Le mot \emph{objet} ne désigne pas seulement une chose matérielle. Il peut
+désigner ce qui se présente à un sujet et devient matière à perception, à
+question ou à action. Son étymologie garde cette image : le latin scolastique
+\emph{objectum} signifie « ce qui est placé devant »\footnote{CNRTL,
+\href{https://www.cnrtl.fr/etymologie/objet}{étymologie d'« objet »}.}.
+Le grec \emph{problēma}, à l'origine de \emph{problème}, désigne de même ce
+qu'on a devant soi et vient d'un verbe qui signifie notamment « jeter devant »
+\footnote{CNRTL,
+\href{https://www.cnrtl.fr/etymologie/probleme}{étymologie de
+« problème »}.}. Les deux mots n'ont pas la même racine, mais ils partagent
+une image : quelque chose est mis devant le sujet et peut appeler une réponse.
+
+Cela conduit à une nouvelle hypothèse : l'intéressant peut être à la racine de
+la réification. Ce qui devient intéressant se détache du fond. Le sujet le
+remarque, y revient, lui attribue des propriétés et commence à construire avec
+lui. Quelque chose devient ainsi un objet pour lui. La réification commence
+lorsque cette naissance relationnelle est oubliée et que l'objet paraît exister
+par lui-même. Il faut donc distinguer l'objectivation, qui rend une chose
+identifiable et manipulable, de la réification, qui efface l'histoire de cette
+construction \parencite{pachet2004reification}.
+
+Cette hypothèse ne vaut pas pour toute réification. Une administration, un
+marché, une classification ou un programme peuvent imposer des objets sans
+intérêt préalable pour ceux qui les subissent. Elle porte d'abord sur la
+réification vécue : ce qui devient intéressant pour un sujet peut devenir un
+objet pour lui, puis lui apparaître comme indépendant de la relation qui l'a
+fait naître. La programmation par objets offre ici une analogie tirée de la
+pratique de construction des systèmes, non une filiation historique.
+
+\subsection{Le néologisme « intérescence »}
+
+J'appelle \emph{intérescence} le processus relationnel et temporel déclenché
+lorsque quelque chose devient intéressant pour un sujet : rupture de
+l'indifférence, premières distinctions, construction, transformations
+successives, puis abandon, nouvelle construction ou transmission. La distinction est donc
+nette : \emph{l'intéressant} qualifie le pouvoir déclencheur de la rencontre ;
+\emph{l'intérescence} désigne la dynamique qu'elle met en mouvement.
+
+Le terme permet aussi de parler d'un champ d'intérescence, de son déplacement
+et de son passage d'un sujet à un autre. L'adjectif \emph{intérescentiel} désigne
+ce qui concerne l'analyse de ces processus. Ces néologismes restent des outils
+proposés, non des résultats acquis. Ils ne seront conservés que s'ils permettent
+de distinguer plus précisément le déclenchement, la trajectoire et les transferts
+que ne le font les usages ordinaires d'« intérêt ».
+
+\section{Propriétés candidates}
+
+La définition constructive reste une hypothèse de travail. Les propriétés qui
+suivent ne sont ni toutes indépendantes ni nécessaires dans chaque cas. Elles
+serviront à comparer les cas, à varier les exemples et à formuler des objections.
+
+Ces propriétés n'ont pas toutes le même statut historique. L'indexicalité
+relationnelle, la dépendance au chemin, la productivité des représentations,
+l'incomplétude structurée, l'orientation prospective et l'affaiblissement par
+la certitude possèdent un précédent direct chez Garve. La spécification des
+prises contrôlables, l'épluchage, la distinction entre énigmes consumables et
+génératives, la généralisation créative et l'auto-application sont les
+prolongements que la thèse devra tester. L'antériorité possible sur la
+question reçoit chez Vazard son précédent contemporain direct.
+
+\subsection{Statut relationnel et dispositionnel}
+
+\begin{enumerate}
+  \item \textbf{Indexicalité relationnelle.} L'intéressant n'est ni contenu
+        dans la forme seule ni réductible à un état privé. Il varie avec
+        \(F\), \(S\), \(H\) et \(t\).
+  \item \textbf{Passage à l'activité.} L'intéressant ne désigne pas un état
+        mental. Il explique le passage possible de l'indifférence à l'attention,
+        puis à la curiosité, à l'émotion ou à une activité qui transforme le
+        sujet. Ces états montrent que la relation agit, sans la définir à eux seuls.
+  \item \textbf{Possibilité du déclenchement.} Une forme peut être susceptible de
+        déclencher une construction sans le faire effectivement, faute
+        d'attention, de temps ou de compétences. La disposition ne s'actualise
+        que dans certaines conditions de rencontre.
+  \item \textbf{Dépendance au chemin.} L'ordre des expériences compte. Une
+        forme rencontrée trop tôt peut rester opaque ; après l'acquisition
+        d'une nouvelle prise, elle peut devenir intéressante.
+  \item \textbf{Antériorité possible sur la question.} L'intérêt peut soutenir
+        une attention ouverte avant que le sujet sache sous quel aspect décrire
+        l'objet. La question et la direction de l'enquête peuvent être des
+        produits de l'intérêt plutôt que ses conditions préalables.
+\end{enumerate}
+
+\subsection{Dynamique de la construction}
+
+\begin{enumerate}[resume]
+  \item \textbf{Écart assimilable.} Il faut assez de différence pour appeler
+        une construction et assez de prise pour qu'elle puisse commencer. Le
+        familier tend vers la trivialité ; l'étranger absolu vers le bruit ou
+        l'abandon.
+  \item \textbf{Production d'idées.} Une forme intéressante
+        produit plus de comparaisons, d'hypothèses, de questions, de scénarios
+        ou de distinctions qu'elle n'en énonce explicitement.
+  \item \textbf{Incomplétude structurée.} Une lacune n'intéresse que si elle
+        appelle une continuation orientée. L'objet fournit des indices pour
+        construire ce qui manque ou reformuler la question.
+  \item \textbf{Transformation de l'espace des possibles.} La construction
+        forte ne se contente pas d'ajouter une représentation : elle modifie
+        les questions formulables, les distinctions disponibles ou les actions
+        concevables.
+  \item \textbf{Épluchage constructif.} Le déclenchement ouvre une succession
+        de prises : chacune dissipe une opacité, révèle une couche ou reformule
+        le problème, puis sert d'instrument à l'opération suivante. Le processus
+        se termine par épuisement de l'objet, épuisement du sujet, abandon devant
+        une résistance sans prise, clôture décidée d'une construction encore
+        féconde ou relance par une résistance productive.
+  \item \textbf{Non-monotonie.} Davantage d'information, de surprise ou
+        d'attention n'implique pas davantage d'intérêt. Une explication peut
+        relancer la construction ou fermer trop vite l'indétermination qui la
+        soutenait.
+  \item \textbf{Auto-extinction ou relance.} Certaines relations sont
+        consumables : la résolution supprime leur intérêt. D'autres sont
+        génératives : chaque prise révèle une résistance ou une question
+        nouvelle.
+\end{enumerate}
+
+\subsection{Difficultuosité et chalépodoxie}
+
+Le manuscrit de \emph{La virtuosité à la portée des caniches}, à paraître chez
+Hermann en 2027, distingue trois régimes qu'il faut préserver
+\parencite[manuscrit, 13--16]{pachet2027virtuosite}. La difficulté dite
+intrinsèque attribue la résistance à la tâche elle-même. La
+\emph{difficultuosité} désigne au contraire une difficulté ressentie : une
+relation mobile entre un sujet, ses compétences et une performance. Elle ne
+croît pas indéfiniment avec la complexité. Dans le cas de la virtuosité, elle
+culmine dans une zone étroite où l'accomplissement paraît extrême mais encore
+humainement crédible ; au-delà, la performance devient un artefact et cesse de
+solliciter l'admiration de la même manière.
+
+Transposée à l'intéressant, cette notion précise la résistance praticable de
+l'énigme. Une difficulté trop faible est déjà résolue ; une difficulté sans
+prise possible ne promet aucune construction. Cette transposition reste une
+hypothèse : la difficultuosité qualifie d'abord la réception d'une performance
+et ne doit pas devenir un synonyme général de l'intéressant.
+
+La \emph{chalépodoxie} décrit un troisième cas, non un degré supérieur de
+difficultuosité. Elle met en relation un domaine réputé difficile, un sujet qui
+n'en a pas surmonté la résistance et un tiers qu'il souhaite impressionner. La
+difficulté devient alors capital symbolique : fluidité, jargon ou assurance
+peuvent simuler la maîtrise et la profondeur sans produire de prise nouvelle.
+Elle fournit ainsi un diagnostic de faux positif :
+\[
+  \text{difficulté travaillée}
+  \neq \text{difficulté ressentie}
+  \neq \text{réputation sociale de difficulté}.
+\]
+On ne peut donc inférer une construction réelle de la durée d'attention, de
+l'opacité d'un discours ou du prestige attaché à sa difficulté.
+
+Cette dynamique oppose l'intéressant à la contemplation au sens fort retenu ici.
+La distinction ne passe pas entre activité corporelle et immobilité : écouter,
+lire ou regarder peuvent engager un travail constructif intense. La contemplation
+désigne le régime qui suspend les opérations transformatrices afin de maintenir
+l'objet intact ou à distance ; elle interdit ou repousse ainsi la construction.
+Dès qu'elle produit une distinction réutilisable, une variation ou une prise
+nouvelle, elle a déjà basculé dans le régime de l'intéressant.
+
+Cette vie de l'intéressant rejoint le processus créatif et son problème de la
+fin \parencite{pachet2026impossibilite}. Les décisions locales ne contiennent
+pas nécessairement leur propre critère d'arrêt. Achever peut donc exiger
+d'imposer une limite à une construction qui pourrait continuer. Cette clôture
+agit en retour sur le parcours et en fait un tout : la fin de la
+construction ne signifie pas nécessairement la mort de l'intérêt ni
+l'épuisement de l'objet.
+
+\subsection{Valeur, transfert et circulation}
+
+\begin{enumerate}[resume]
+  \item \textbf{Neutralité affective relative.} L'intéressant peut être
+        agréable, pénible, inquiétant ou répugnant. Il n'implique pas en
+        lui-même une approbation morale ou esthétique.
+  \item \textbf{Passage à d'autres domaines.} Une construction gagne en portée
+        lorsqu'elle devient modèle ou métaphore contrôlée pour d'autres
+        domaines.
+  \item \textbf{Concision féconde.} Certaines formes condensent
+        rétrospectivement plusieurs phénomènes tout en ouvrant prospectivement
+        de nouvelles dérivations.
+  \item \textbf{Contagion médiée.} L'intérêt ne se transmet pas comme une
+        propriété attachée à l'objet. On peut toutefois préparer chez autrui les
+        conditions de son apparition en installant une attente ou en fournissant
+        des prises.
+\end{enumerate}
+
+\paragraph{Peut-on rendre tout intéressant ?}
+
+Cette question prolonge directement la conception constructive. Rendre une
+matière intéressante, ce n'est pas déposer dans l'esprit d'autrui un intérêt
+déjà formé. C'est accompagner chez lui le même travail mental que celui qui
+constitue l'intéressant : commencer à voir des problèmes, des différences et
+des questions là où il ne voyait auparavant qu'une matière indifférente. Cet
+accompagnement demande de l'ingéniosité au sens de l'ingénieur qui construit.
+Le professeur construit les conditions d'une construction que l'élève devra
+accomplir lui-même.
+
+Gilles de La Ménardière racontait ainsi avec émotion comment son professeur
+avait fini, contre toute attente, par lui rendre le droit administratif
+intéressant. Devenu conseiller d'État, il réussissait à son tour à faire
+partager son enthousiasme pour le problème compliqué du respect de la loi.
+Cette anecdote ne prouve pas que tout peut être rendu intéressant. Elle fournit
+un cas et un critère : l'accompagnement réussit lorsque l'intérêt survit à la
+présence du professeur, que l'élève poursuit seul les questions découvertes et
+qu'il peut à son tour les faire découvrir. Elle oblige ainsi à distinguer la
+construction devenue autonome de la simple séduction par un médiateur.
+
+Il faut aussi distinguer le coût d'une exploration de l'exploitation répétitive
+de formes déjà rentables. Si les rencontres
+intéressantes sont rares et imparfaitement prévisibles, une production ouverte
+peut rendre visibles de nombreux essais infructueux ; cela ne justifie ni la
+réduction de la diversité effective, ni la concentration de l'exposition. La
+manipulation suppose une action identifiable, un effet démontrable et une
+relation inégale. L'hypothèse statistique forte sur la rareté reste ici une
+piste, pas un point de départ.
+
+\subsection{Propriété réflexive}
+
+\begin{enumerate}[resume]
+  \item \textbf{Auto-application.} Le concept de l'intéressant peut lui-même
+        déclencher les comparaisons, distinctions, modèles et révisions qu'il
+        décrit. « L'intéressant est intéressant » affirme que le concept peut,
+        dans certaines conditions, entrer dans son propre domaine
+        d'application.
+\end{enumerate}
+
+\section{Temporalité, apprentissage et presque-apprenable}
+
+L'intérêt se déplace avec l'apprentissage. Une régularité d'abord opaque peut
+devenir accessible, produire un gain de compréhension, puis s'épuiser lorsqu'elle
+est acquise. Les théories du progrès de compression et de la motivation
+intrinsèque formalisent une version de cette dynamique
+\parencite{schmidhuber1997interesting,schmidhuber2009compression,oudeyer2007intrinsic,oudeyer2007typology}.
+Si \(E_t(o,S)\) désigne l'erreur du modèle du sujet \(S\) face à l'objet \(o\),
+un progrès local peut être noté
+\[
+  P_t(o,S)=E_{t-\Delta}(o,S)-E_t(o,S).
+\]
+Les situations déjà maîtrisées et les situations inapprenables ont toutes deux
+un progrès proche de zéro. Les niches de progrès sont celles où une amélioration
+est possible.
+
+Cette dérivée temporelle doit être distinguée d'une compression statique de la
+représentation. La parcimonie tonale peut produire une analyse globalement
+compacte en réduisant son vocabulaire de centres, sans mesurer si un sujet vient
+de construire cette analyse, la possédait déjà ou ne l'entendra jamais
+\parencite{pachet2026tonalparsimony}. Une faible valeur de compacité peut être la
+prise acquise au terme d'un apprentissage ; elle n'est ni le progrès de cet
+apprentissage ni une mesure de l'intéressant.
+
+Cette hypothèse rejoint, sans s'y réduire, la zone intermédiaire entre ennui et
+anxiété. À compétences fixes, une difficulté croissante fait apparaître la
+succession
+\[
+  \text{ennui}\longrightarrow\text{intéressant/flow}
+  \longrightarrow\text{anxiété}.
+\]
+Pour une tâche fixe, l'apprentissage peut inverser le parcours. La zone de flow
+désigne ici un ajustement structurel entre compétence et difficulté, non le seul
+état psychologique d'absorption. Une hésitation ou une rupture peuvent rester
+intéressantes tant que le sujet conserve une prise et peut réorganiser ses
+attentes.
+
+Le langage déplace cette frontière. Un mot, un concept ou une notation compacte
+des distinctions et parfois des opérations en une unité réutilisable. Ce qui
+exigeait un travail devient une prise pour une construction nouvelle. La zone
+du presque-apprenable est donc historiquement mobile et symboliquement médiée
+\parencite{vygotsky1978mind,lenat1991thresholds,lenat2008turtle,koestler1989act,steels2005coordinating,steels2015talkingheads}.
+Nommer ne suffit toutefois pas : un terme n'est une prise que s'il peut être
+déplié en distinctions, comparaisons, prédictions, opérations ou exemples
+contrôlables.
+
+\section{Récursivité : « l'intéressant est intéressant »}
+
+La relation possède d'abord une récursivité diachronique :
+\[
+  I(F,S\mid H,t)\longrightarrow
+  \text{construction}\longrightarrow S'
+  \longrightarrow I(F,S'\mid H,t+1).
+\]
+La construction modifie le sujet et donc les conditions des évaluations
+suivantes. L'objet n'est plus rencontré par le même sujet au sens pertinent :
+ses catégories, ses attentes et son espace de possibilités ont changé.
+
+Elle peut aussi s'appliquer au concept lui-même. Il peut devenir intéressant
+de comprendre pourquoi une chose est intéressante, puis de comprendre ce que
+cette première explication laisse encore inexpliqué. L'enquête prend alors pour
+nouvel objet la relation qui l'avait déclenchée. La formule
+\emph{l'intéressant est intéressant} n'est donc pas une tautologie universelle,
+mais l'énoncé d'une auto-application possible.
+
+Cette boucle explique pourquoi le concept se laisse difficilement fixer. Toute prise
+acquise transforme le répertoire d'exemples, les capacités de discrimination et
+la frontière du problème ; une définition féconde fait ainsi apparaître les cas
+qui obligeront à la réviser. Il n'en résulte ni paradoxe ni ineffabilité. Des
+propriétés locales et contrôlables restent formulables, mais la théorie doit
+tenir compte de son propre effet, de son histoire et de ses révisions.
+
+Enfin, l'auto-application n'est pas un critère de vérité. Une théorie
+intéressante de l'intéressant peut être fausse ; une théorie ennuyeuse peut être
+exacte. La récursivité décrit ce que l'enquête fait à son objet et à son sujet,
+non ce qui valide ses propositions.
+
+\section{Cadre théorique et explication naturelle}
+
+La théorie devra répondre à trois questions. Comment l'histoire et le jugement
+du sujet changent-ils son expérience ? Comment la mémoire et l'attente donnent-elles
+une forme au temps vécu ? Comment une organisation d'ensemble produit-elle des
+effets que ses éléments isolés n'expliquent pas ? La philosophie du sujet, la
+phénoménologie du temps et l'étude des systèmes complexes fourniront des réponses
+à comparer
+\parencite{petitot1993phenomenologie,petitot2002naturaliser}.
+
+La préface de la troisième partie de l'\emph{Éthique} fournit un précédent
+\parencite{spinoza1966ethique}. Spinoza refuse de
+traiter les affects humains comme un « empire dans un empire » soustrait aux
+lois communes de la nature. Son exemple invite à chercher les causes d'une
+expérience subjective sans transformer celle-ci en propriété de l'objet. On
+peut rendre ses conditions et son évolution comparables sans placer l'intérêt
+dans la forme seule.
+
+Les idées des affections enveloppent à la fois « la nature de notre corps et la
+nature présente du corps extérieur »
+\parencite[III, prop. XXVII, dém.]{spinoza1861oeuvres}. Cette phrase rappelle que
+l'effet d'une rencontre dépend à la fois de la forme, de l'histoire et de l'état
+du sujet, de son milieu et des circonstances. L'intéressant change alors ce que
+le sujet peut percevoir, comprendre, anticiper ou faire.
+
+Expliquer cette relation demandera de comparer le récit des sujets, leurs
+comportements, leurs apprentissages, les formes étudiées et les modèles
+informatiques. Aucun de ces points de vue ne suffira seul. Le plaisir
+de découvrir et celui de construire
+\parencite{feynman1999pleasure,florman1996existential} peuvent accompagner
+l'intéressant sans le définir : une compréhension pénible peut rester
+intéressante, tandis qu'une explication plaisante mais sans pouvoir de
+distinction peut n'être qu'une impression de clarté.
+
+\part{Le concept au travail}
+
+\section{La musique : temporalité et micro-émotions}
+
+La musique sera le principal terrain d'étude parce qu'elle rend
+particulièrement visibles les rapports entre mémoire, attente, surprise,
+résolution, répétition et épuisement. Meyer puis Narmour ont montré que l'affect
+et la signification musicale dépendent d'attentes apprises, réalisées, retardées
+ou déjouées
+\parencite{meyer1956emotion,narmour1990basic,narmour1992complexity}. Les modèles
+informationnels et neuro-symboliques précisent certains de ces processus
+\parencite{abdallah2009information,berger1999expectations,gang1999unified}.
+
+Expliquer pourquoi un titre est intéressant ne consiste cependant pas à repérer
+une quantité moyenne de surprise. L'enquête portera sur des trajectoires
+d'attention à plusieurs échelles : micro-émotions locales, relations entre
+mélodie et harmonie, forme globale, histoire des écoutes et activité de
+l'auditeur. Les chansons Jotney fourniront un cas directeur : elles peuvent être
+entendues comme des solutions au problème de maintenir une mélodie autonome et
+chantable tout en faisant voyager l'harmonie sans exhiber le procédé.
+
+\emph{Histoire d'une oreille} fournit un vocabulaire phénoménologique et une
+méthode \parencite{pachet2018oreille}. L'\emph{écoute superposée} soumet la
+musique à des variations intérieures. L'\emph{optale} désigne le sentiment
+qu'une forme est un optimum local parce que ses variantes proches échouent ; la
+\emph{pseudoptale} avertit que la familiarité peut simuler cette nécessité. Les
+\emph{fausses évidences} et l'\emph{écoute surattentive} permettent d'examiner
+les faux positifs produits par l'auditeur lui-même. Le terrain musical mettra
+ainsi à l'épreuve la temporalité, la dépendance au chemin, l'écart assimilable,
+la non-monotonie et l'auto-extinction de l'intérêt.
+
+La parcimonie tonale ajoute une opération de reconstruction contrôlable
+\parencite{pachet2026tonalparsimony}. Une suite d'accords admet plusieurs
+trajectoires de centres : l'analyse choisit d'abord les transitions les plus
+continues, puis le vocabulaire global le plus compact. Cette économie devient
+une prise lorsqu'elle soutient anticipation, variation ou intervention. Les cas
+d'anti-compression jouent alors le rôle de contre-épreuves : une unité gagnée
+dans la représentation ne vaut plus comme progrès si elle efface une différence
+fonctionnelle pour l'oreille ou la pratique experte.
+
+La bonne définition de mots croisés décrite par Perec fournit un analogue
+linguistique de l'optale \parencite{perec1999motscroises}. Sa solution paraît
+évidente une fois trouvée, alors que le problème semblait auparavant insoluble : le
+couple indice--réponse apparaît alors comme un optimum local qu'une formulation
+plus explicite ou une autre réponse affaiblirait. Cette propriété est cruciale,
+voire \emph{cruciverbiale}, parce que le cas rend particulièrement brève et
+observable la transformation qui fait passer d'une pluralité de lectures à une
+nécessité rétrospective.
+
+\subsection{Honey Pie : une note qui fait question}
+\label{sec:honey-pie}
+
+On peut aimer \emph{Honey Pie} pour son allure, son balancement, sa mélodie sautillante.
+Mais quelque chose de plus précis peut y retenir l'oreille. Sur la première syllabe
+de « crazy », la mélodie tombe sur un si bémol, étranger à la gamme de Sol majeur
+dans laquelle elle semblait installée. Cette note surprend, et pourtant elle trouve
+sa place. Comment cela se fait-il ?
+
+L'accord qui l'accueille est un Mi bémol septième : le si bémol en est la quinte.
+La note est donc étrangère au cadre tonal initial, mais appartient pleinement à son
+appui harmonique du moment. Reste à comprendre où ce détour conduit. Mi bémol
+septième glisse d'un demi-ton vers Mi septième ; de là s'enchaînent La septième,
+Ré septième, puis Sol. Le premier mouvement est chromatique ; les suivants forment
+une cascade de dominantes qui ramène au point de départ
+\parencite{blick2013honeypie,pollack1998honeypie}.
+
+Ces noms d'accords ne sont pas encore l'essentiel. Ce qui compte est le chemin
+qu'ils permettent de reconstruire : entendre comment l'harmonie accueille une note
+inattendue, puis comment cet appui lui-même rejoint une trajectoire familière. On
+peut alors se demander ce que deviendrait la mélodie sous un autre accord, ou comment
+le retour changerait si l'on supprimait le détour. Une surprise locale ouvre ainsi
+plusieurs possibilités de comparaison.
+
+La réécoute peut s'en trouver transformée. Le si bémol n'est plus seulement cette
+drôle de note que l'on attend avec plaisir : on entend aussi les relations qui lui
+donnent sa place. L'explication n'abolit pas nécessairement l'étonnement ; elle peut
+le préciser. La question se déplace : comment une mélodie aussi simple à suivre
+peut-elle porter un tel détour harmonique ? C'est cette articulation que le cas
+Jotney permet d'explorer.
+
+L'intérescence désignerait ici ce passage de l'accroche à une activité de
+construction. « J'aime » peut demeurer, mais « comment ça marche ? » ouvre un autre
+rapport à la chanson. Cela n'exige ni vocabulaire savant ni question explicitement
+formulée : reprendre un fragment en imaginant une autre suite peut déjà engager ce
+travail. Inversement, savoir analyser le passage ne suffit pas à le trouver
+intéressant. L'enjeu est de décrire comment, pour une oreille donnée, la rencontre
+avec cette musique suscite et nourrit une telle activité.
+
+Ce parcours possible reprend un exemple d'\emph{Histoire d'une oreille}
+\parencite[119--120]{pachet2018oreille}, présenté un ton plus haut.
+Ce n'est pas un témoignage daté de première écoute : variantes et effets de
+réécoute restent à documenter.
+
+\section{L'intelligence artificielle : expliciter et perdre la cible}
+
+Les systèmes d'intelligence artificielle formeront un deuxième terrain d'étude.
+Les travaux sur Flow Machines, les interactions réflexives, la génération
+markovienne sous contraintes et l'\emph{interestingness} computationnelle ont
+produit des objets, des protocoles, des réussites et des échecs
+\parencite{pachet1999surprising,pachet1999active,pachet1999programs,pachet2000melodie,
+pachet2002continuatorinteraction,pachet2004flowmachines,pachet2004reification,
+pachet2004cybernetic,pachet2004childrenreflect,addessi2005experiments,
+pachet2006clefs,pachet2006creativity,pachet2006reflective,pachet2008machines,
+jones2009stimulating,pachet2006interactionsreflexives,addessi2006flowmachine,
+aucouturier2002similarity,pachetroy2008hitsong,pachet2011hitsong,
+lerch2011closedloop,
+milipachet1995regularity,pachet2012virtuosity,martin2016creativeprocess,
+pachet2021assisted,pachet2026markov}.
+Ils rendent explicites des opérations souvent laissées implicites :
+échantillonnage, contrainte, évaluation, construction de modèles, sélection et
+direction.
+
+Leur succession est elle-même instructive. Le programme initial isole les
+propriétés de la forme et les attentes apprises, l'écoute active introduit le
+parcours du sujet, les machines de flow construisent une boucle réflexive, et
+l'analyse de la réification rappelle que chaque modèle reste indexé sur ses
+exemples nourriciers et ses usages. La thèse ne découvre donc pas après coup une
+doctrine unitaire dans ces travaux ; elle reconstruit la relation que leurs
+différences laissaient distribuée.
+
+Un antécédent plus ancien formule déjà une topologie de l'intéressant dans un
+cadre informatique précis. Pour sélectionner ce qui mérite d'être paraphrasé
+dans une trace de preuve de Cyc, \textcite{milipachet1995regularity} distinguent
+trois régimes : la régularité parfaite, souvent tautologique ; l'irrégularité
+arbitraire, qui n'offre aucune prise ; et l'irrégularité structurée par les
+règles de la base, qui peut révéler une propriété importante du monde ou un
+concept manquant. Ce critère local de génération de documents n'est pas encore
+une théorie psychologique ou esthétique générale. Il anticipe néanmoins la
+notion centrale d'une déviation explicable, située entre ordre sans surprise et
+nouveauté sans intelligibilité.
+
+Deux résultats précisent directement cette reconstruction. Les études de la
+créativité musicale proposent comme unité d'analyse le couple formé par le sujet
+et le système, en comparant à la fois sa production et l'expérience du sujet à
+une condition sans système. L'expérience de composition par feedback montre en
+outre que l'accord esthétique dépend de l'expérience des juges : agréger des
+notes ne supprime donc pas l'horizon depuis lequel elles sont produites.
+
+Les systèmes réflexifs ajoutent une distinction entre imitation et intérêt.
+
+Dans \emph{Des machines à sortir de soi}, les objets intéressants sont décrits comme
+des effets secondaires d'une interaction avec une image imparfaite et
+continuellement révisée du sujet. Les sessions du Continuator qui réussissaient
+le mieux l'imitation immédiate n'étaient pas nécessairement celles dont les
+enregistrements paraissaient ensuite les plus intéressants
+\parencite{pachet2008machines}. Une mesure de performance locale peut donc
+manquer la fécondité rétrospective de la trajectoire.
+
+Un travail antérieur sur la similarité formule une limite analogue plus
+directement encore. Une mesure timbrale peut être valide tout en renvoyant des
+rapprochements triviaux ; l'effet Aha apparaît lorsque cette proximité contredit
+une attente construite par les métadonnées textuelles
+\parencite{aucouturier2002similarity}. L'évaluation auprès de dix utilisateurs et
+les niveaux de confiance définis à la main interdisent d'en faire une théorie
+générale. Le cas anticipe néanmoins la thèse relationnelle : l'intéressant ne se
+trouve pas dans une mesure isolée, mais dans ce que son écart à une autre attente
+fait comprendre à un sujet.
+
+Les travaux sur la \emph{Hit Song Science} fournissent quant à eux un résultat
+négatif instructif. Sur 32 978 titres, des descripteurs audio et des centaines
+d'étiquettes humaines ne classent pas la popularité au-delà du hasard, alors que
+d'autres propriétés subjectives sont apprenables sur les mêmes données
+\parencite{pachetroy2008hitsong}. Le chapitre de synthèse montre pourquoi la cible
+est instable : exposition répétée, information sociale et décisions de diffusion
+participent à produire le succès qu'elles servent ensuite à prédire
+\parencite{pachet2011hitsong}. Ce résultat ne prouve pas que les propriétés de la
+forme sont sans effet ; il interdit de traiter la popularité comme une propriété
+intrinsèque et indépendante de son histoire.
+
+Deux expériences sur les canaris permettent enfin de séparer virtuosité et
+interaction. Le chapitre précédent rapporte une étude où les femelles préfèrent
+des trilles artificiels combinant largeur de bande et vitesse au-delà des limites
+ordinaires de production : ce cas soutient une sensibilité à la difficulté du
+geste, sans démontrer la résonance motrice supposée par la notion de
+difficultuosité. \emph{De l'impossibilité de créer} développe précisément cette
+interprétation personnelle : puisque les femelles possèdent une compétence vocale
+latente, elles pourraient évaluer le chant entendu relativement à un corps possible,
+et non par une mesure acoustique isolée \parencite{pachet2026impossibilite}. Cette
+hypothèse conceptuelle doit rester distinguée du résultat expérimental. Dans une
+autre étude, des femelles vocalisent davantage lorsque
+la réponse informatique est contingente que pendant la diffusion des mêmes
+appels enregistrés (8,9 contre 3,13 vocalisations par minute chez sept sujets
+répondeurs) \parencite{pachet2011hitsong,lerch2011closedloop}. Le second résultat
+porte sur la relation active, non sur la virtuosité ; leur rapprochement montre
+deux manières complémentaires de fabriquer expérimentalement une situation où
+une préférence ou un engagement devient observable.
+
+Un jalon antérieur formalise déjà l'intéressant comme tension plutôt que comme
+maximum scalaire. \textcite{pachet1999programs} ramènent le choix musical à deux
+désirs contradictoires, répétition et surprise, puis construit des programmes où
+la similarité assure une continuité locale tandis que la différence et la
+cardinalité produisent de la variété globale. La valeur visée appartient ainsi à
+la trajectoire : un titre peut devenir le bon morceau au bon moment sans être
+préféré isolément. Le papier ne définit toutefois ni une mesure générale de
+l'intéressant ni une contrainte de rupture. La thèse interprète la variété comme
+possibilité de rompre une continuité devenue prévisible et ajoute l'histoire du
+sujet, pour lequel une même séquence peut être trop répétitive ou trop
+discontinue.
+
+La séquence Flow Machines apporte une autre leçon interne. Une probabilité de style
+ne produit pas à elle seule une forme longue ; les contraintes rendent possibles le
+mètre, la direction, la variation ou l'absence de fragments copiés
+\parencite{pachet2011markov,barbieri2012lyrics,papadopoulos2014avoiding,
+papadopoulos2016nonplagiaristic,papadopoulos2016flowcomposer,
+pachet2017variations}. Mais chacune de ces garanties reste relative à la propriété
+formalisée. FlowComposer peut ainsi produire une réharmonisation nouvelle, valide et
+stylistiquement reconnaissable, néanmoins décrite comme moins intéressante que
+l'originale. La différence entre sortie admissible et sortie intéressante ne vient
+donc pas d'une objection extérieure : elle apparaît au cœur même de la construction
+des systèmes.
+
+\emph{Hidden Biases in Conditioning Autoregressive Models}, dans sa version
+longue soumise à NeurIPS, radicalise cette distinction
+\parencite{pachet2026biases}. Satisfaire la contrainte ne garantit ni les bons
+poids entre solutions valides ni la conservation de tout leur support. Le papier
+ne fournit pas une théorie de l'intéressant ; il donne une preuve technique du
+fait que le problème formel annoncé et le comportement effectif du générateur
+peuvent diverger sous la pression de la tractabilité.
+
+Cette difficulté motive un test architectural. Un transformer peut explorer en
+largeur des hypothèses, reformulations et décompositions ; un solveur SAT, SMT ou
+par contraintes peut poursuivre en profondeur leurs conséquences et renvoyer
+solutions, conflits ou contre-exemples. Une boucle hybride utiliserait ces
+retours pour réviser la représentation elle-même. Le test comparera transformer
+seul, solveur seul et boucle hybride afin de déterminer si la coopération apprend
+seulement à mieux choisir les branches ou invente des prises qui changent la
+difficulté pratique du problème. Cette architecture fournit une hypothèse à
+tester. Elle ne suppose pas qu'un composant logiciel corresponde directement à
+un mécanisme psychologique humain.
+
+Les expériences du Continuator avec de jeunes enfants ajoutent une précision
+temporelle. Une interaction soutenue ne progresse pas nécessairement de façon
+linéaire : certains temps morts réajustent le dialogue, et une erreur du système
+peut être abandonnée ou reprise comme matériau musical selon la prise qu'elle
+laisse au sujet. La durée d'attention ne suffit donc pas ; il faut reconstruire
+les anticipations, ruptures et reprises de la séquence
+\parencite{addessi2005experiments,addessi2006flowmachine}.
+
+L'IA est également le cas réflexif privilégié de la substitution de cible. Un
+système peut résoudre le problème formel tout en supprimant sa
+partie intéressante. Les métriques de nouveauté, de surprise, de diversité, de
+préférence ou de popularité sont des indicateurs locaux ; elles ne
+doivent pas être confondues avec la cible relationnelle
+\(I(F,S\mid H,t)\). Le succès expérimental pertinent ne sera donc pas seulement
+la génération d'objets jugés intéressants, mais la capacité d'un modèle à
+prédire ou expliquer des transformations d'attention, d'apprentissage et de
+construction.
+
+\section{La créativité : produire, juger et reconstruire un problème}
+
+La créativité permet de distinguer production du nouveau et production de
+l'intéressant. Une génération peut être inédite tout en restant arbitraire ;
+une solution peut employer des matériaux connus tout en reconfigurant l'espace
+des possibles. Certaines formes paraissent nécessaires après leur apparition,
+alors qu'elles n'étaient pas déductibles auparavant. Elles rendent visibles
+leurs propres contraintes et donnent l'impression d'une simplicité de surface
+qui dissimule une genèse improbable
+\parencite{pachet2026impossibilite,pachet2027virtuosite}.
+
+L'objet intéressant peut ainsi être rencontré avant que son problème soit
+connu. Le sujet reconstruit à rebours les contraintes que la solution satisfait,
+les alternatives qu'elle exclut et la question qu'elle rend visible. Cette
+reconstruction ne doit pas devenir ad hoc : elle devra permettre des variations,
+des prédictions ou des comparaisons qui auraient pu échouer. L'étude de la
+créativité testera surtout la production d'idées, l'incomplétude structurée, la
+transformation de l'espace des possibles et la concision féconde.
+
+\section{La philosophie : fécondité et auto-application}
+
+Les textes philosophiques aideront à préciser le concept, à révéler ses
+présupposés et à formuler des contre-exemples. Le corpus historique permettra
+d'étudier comment le phénomène a
+été distribué entre jugement, esthétique, curiosité, attention, invention et
+ennui.
+
+La philosophie permet aussi d'étudier l'auto-application. Une théorie de
+l'intéressant doit expliquer pourquoi elle déclenche elle-même des distinctions
+et de nouvelles questions, tout en acceptant que cette fécondité ne la valide pas. Son
+évaluation exigera donc deux séries de critères : rendement conceptuel,
+production de problèmes et transferts d'une part ; cohérence, exactitude
+historique et résistance aux objections d'autre part.
+
+Le projet \emph{Snarky} fournit ici un cas personnel et contrôlable. Formaliser
+l'intégralité de la troisième partie de l'\emph{Éthique} sous forme de règles
+d'inférence d'ordre 2 ne suffit ni à établir une interprétation nouvelle ni à
+garantir une meilleure compréhension de Spinoza. Le travail oblige toutefois à
+reconstruire explicitement les dépendances entre définitions, axiomes et
+propositions, et à rendre visibles des choix de représentation habituellement
+implicites. Ce travail donne ainsi une manière active de s'approprier le texte.
+On peut rapprocher cette appropriation par participation de l'effet IKEA,
+mais à titre d'analogie et non de preuve empirique : l'effet établi concerne la
+valorisation accrue d'un objet après une participation réussie à sa construction,
+non l'apprentissage ou la justesse d'une interprétation
+\parencite{norton2012ikea}. Sa transposition aux systèmes créatifs déplace de
+même l'enjeu de la qualité intrinsèque du résultat vers celle de l'interaction et
+la possibilité, pour le sujet, de reconnaître sa contribution dans l'objet
+\parencite[152--153]{pachet2026generation}.
+
+\section{La littérature : incomplétude, style et interprétation}
+
+La littérature fournit un terrain distinct de la musique parce que la
+construction y est médiée par le langage, la narration, les voix et les attentes
+sémantiques. Elle permettra d'étudier comment une phrase ou un récit fournit
+assez de prises pour orienter l'interprétation sans l'épuiser. L'intérêt peut y
+naître d'une incomplétude structurée, d'une attente narrative, d'une contrainte
+formelle, d'une ruse avec la langue ou d'un déplacement des catégories
+ordinaires.
+
+Ce terrain devra également distinguer fécondité et pseudo-profondeur. Une
+opacité peut produire des interprétations parce qu'elle est structurée ; elle
+peut aussi entretenir seulement la promesse indéfinie qu'une clef viendra.
+Variations stylistiques, paraphrases, continuations concurrentes et comparaison
+des lectures permettront d'examiner si le texte produit des prises
+transférables ou seulement une fascination. La littérature testera ainsi
+l'incomplétude structurée, la contagion médiée, la dépendance à l'horizon
+culturel et la récursivité interprétative.
+
+Une analyse \emph{intérescentielle} ajoutera une question plus profonde : non
+seulement pourquoi le texte intéresse, mais ce qui commence, continue ou cesse
+de compter pour les personnages, le narrateur et le lecteur. Son unité sera la
+relation dynamique par laquelle un objet, une personne, un signe ou une
+possibilité ouvre des prises nouvelles. Cette méthode ne devra jamais rebaptiser
+toute motivation « intérescence » : une douleur, un manque, une obligation ou
+une demande de réparation peuvent mettre puissamment en mouvement sans qu'un
+objet devienne intéressant pour le personnage.
+
+Trois textes fourniront une première comparaison. Proust permettra de suivre
+comment des intérescences commencent, se transforment, s'épuisent ou recommencent ;
+\emph{Bartleby}, la raréfaction apparente de l'intérescence interne et son
+transfert vers le narrateur et le lecteur ; le \emph{Livre de Job}, une
+motivation morale et affective extrême sans intérescence interne identifiable.
+Job veut exposer sa cause et obtenir une réponse, mais le texte ne montre pas un
+domaine qu'il explorerait parce qu'il s'est mis à l'intéresser. Les discours
+divins sur la création conduisent au silence et à la rétractation plutôt qu'à
+une curiosité représentée : l'énigme devient intéressante pour le lecteur, non
+nécessairement pour Job \parencite{jps1985tanakh}.
+
+Ce cas ouvre enfin une hypothèse généalogique prudente. Certains textes
+religieux pourraient représenter une vie psychique mue principalement par
+l'épreuve, la loi ou l'obligation, là où le roman moderne rendrait davantage
+visibles les relations singulières par lesquelles quelque chose se met à
+compter. L'intérescence serait alors une relève immanente de la fonction motrice
+de la morale, non son remplacement normatif. Kant fournit une charnière en
+montrant comment la loi devient mobile et intérêt pour un être fini
+\parencite{kant1848moralepratique}. Cette succession reste à mettre à l'épreuve :
+un véritable contre-cas religieux devrait présenter un objet non prescrit qui
+ouvre pour un personnage des prises successives et transformatrices. Une
+motivation intense, à elle seule, ne suffit pas.
+
+\section{Méthode comparative et critères d'épreuve}
+
+La discipline générale de la recherche peut se condenser dans une maxime :
+
+\begin{quote}
+\textbf{Conceptualiser l'intéressant sans désintéresser le concept de
+l'expérience qui lui donne naissance.}
+\end{quote}
+
+Cette maxime organise deux temps réversibles. La \emph{fidélité au phénomène}
+part de rencontres effectivement éprouvées et décrit la rupture d'indifférence,
+l'orientation de l'attention, la résistance, la prise, l'activité déclenchée,
+puis l'épuisement ou la relance. L'\emph{extraction de structure} compare ensuite
+les cas, produit des distinctions et des contre-exemples, puis formule des
+invariants révisables. Le concept doit enfin retourner aux cas qui l'ont motivé
+afin d'y rencontrer ses faux positifs, ses résidus et ses conditions de révision.
+
+Garve montre qu'une enquête partie de la psychologie effective peut rechercher
+des conditions générales ; l'exigence kantienne interdit de s'arrêter à
+l'impression privée. Ces deux repères donnent une méthode, sans supposer une
+filiation ni fusionner leurs doctrines.
+
+L'étude portera sur cinq terrains. Ils permettront de voir ce que le concept
+explique réellement et dans quels cas il ne suffit pas. La recherche combinera :
+
+\begin{itemize}
+  \item l'analyse conceptuelle de l'intéressant et de ses voisins ;
+  \item la reconstruction historique et la lecture directe des sources ;
+  \item une phénoménologie située de cas musicaux, littéraires, mathématiques,
+        scientifiques et philosophiques ;
+  \item des comparaisons contrefactuelles : variations intérieures,
+        continuations compétentes, nouvelles lectures ou écoutes et imitations ratées ;
+  \item l'analyse réflexive de systèmes construits et, lorsque cela est
+        pertinent, des expériences sur le retour à l'objet, l'abandon, l'apprentissage
+        et l'évolution des jugements ;
+  \item la confrontation avec les modèles de l'attente, de la compression, de
+        la curiosité, du flow et de la génération contrainte.
+\end{itemize}
+
+Trois niveaux resteront distingués : les résultats scientifiques et les
+propriétés effectives des systèmes ; les propositions philosophiques ; les
+comparaisons argumentées qui montrent ce que la construction d'un système ou
+l'analyse d'un cas permet de comprendre sans prétendre le démontrer.
+
+Une hypothèse gagnera en force si elle permet de décrire une trajectoire,
+d'identifier les conditions de variation de l'intérêt, de distinguer des
+phénomènes auparavant confondus, d'anticiper un changement ou de produire un
+contre-exemple. La thèse assumera aussi les résultats négatifs : certaines
+propriétés pourront n'être valables que pour un terrain, et aucun modèle unique
+ne sera présupposé capable d'épuiser l'objet.
+
+\section{Corpus}
+
+Le corpus principal réunira \emph{Histoire d'une oreille}, les chansons Jotney,
+les essais sur l'impossibilité de créer et la virtuosité
+\parencite{pachet2018oreille,pachet2026impossibilite,pachet2027virtuosite}, les
+travaux sur les systèmes génératifs et l'\emph{interestingness}, ainsi que les
+sources philosophiques et scientifiques effectivement mobilisées.
+
+Le corpus sera organisé en trois cercles : sources directement argumentées dans
+le manuscrit ; cas de comparaison et d'objection ; programme de lectures encore
+à consolider. Le corpus littéraire sera resserré en fonction des propriétés à
+tester plutôt qu'étendu selon un principe d'exhaustivité historique. Cette
+organisation doit maintenir un lien explicite entre chaque source, la
+proposition qu'elle soutient et le statut réel de sa lecture.
+
+\section{Contributions attendues}
+
+La thèse vise six contributions :
+
+\begin{enumerate}
+  \item une histoire problématisée qui restitue Garve comme antécédent direct de
+        l'hypothèse constructive et explique pourquoi ce noyau a été peu repris,
+        en étudiant le déclassement, ses reprises esthétique et morale, puis sa dispersion
+        disciplinaire ;
+  \item une définition relationnelle, dispositionnelle et constructive,
+        exprimée par \(I(F,S\mid H,t)\), ainsi qu'une hypothèse sur le passage
+        de l'intéressant à la constitution d'un objet puis, parfois, à sa
+        réification ;
+  \item un faisceau organisé de propriétés permettant de comparer apparition,
+        maintien, circulation, épuisement et relance de l'intérêt ;
+  \item une théorie réflexive expliquant à la fois l'auto-application du concept
+        et une part de son insaisissabilité ;
+  \item une série d'épreuves différentielles dans la musique, l'IA, la
+        créativité, la philosophie et la littérature ;
+  \item une méthode de formalisation locale qui distingue explicitement cible,
+        indicateur, procédure effective, résultat scientifique et portée
+        philosophique.
+\end{enumerate}
+
+Le résultat ne sera pas nécessairement une définition fermée. Il pourra prendre
+la forme d'un ensemble cohérent de propriétés, de distinctions et de critères de
+variation. Un prolongement formel examinera notamment la
+non-compositionnalité, la non-monotonie, les modalités dynamiques et les
+conditions d'une axiomatique minimale.
+
+\section{Plan courant de la thèse}
+
+\begin{enumerate}
+  \item \textbf{Première partie --- Constituer le problème}
+    \begin{enumerate}
+      \item L'angle mort et les concepts concurrents.
+      \item Garve : attention, lacune et construction depuis des matériaux
+            antérieurs.
+      \item L'échec de Garve : défaite de la \emph{Popularphilosophie}, captures
+            esthétique et morale, et déplacement vers le psychisme fondamental.
+      \item De Schlegel aux reprises contemporaines : déclassement, dispersion
+            et faible place de l'intéressant dans la tradition philosophique.
+      \item Le risque de substitution de cible : indicateur, procédure et résidus.
+    \end{enumerate}
+  \item \textbf{Deuxième partie --- Construire le concept}
+    \begin{enumerate}
+      \item La relation \(I(F,S\mid H,t)\) et la construction d'une prise.
+      \item Objet, problème, objectivation et réification.
+      \item Les propriétés relationnelles, dynamiques et transmissives.
+      \item Apprentissage, flow, presque-apprenable et langage.
+      \item Récursivité et auto-application : « l'intéressant est intéressant ».
+      \item Naturalisation, limites et modèles locaux.
+    \end{enumerate}
+  \item \textbf{Troisième partie --- Le concept au travail}
+    \begin{enumerate}
+      \item Musique : attentes, micro-émotions et variations.
+      \item Intelligence artificielle : génération, évaluation et perte de la
+            cible.
+      \item Créativité : nécessité inventée et problème implicite.
+      \item Philosophie : fécondité et réflexivité.
+      \item Littérature : incomplétude, style et interprétation.
+      \item Comparaison des terrains et révision du concept.
+    \end{enumerate}
+\end{enumerate}
+
+\section{Travaux personnels directement liés}
+
+\begin{itemize}
+  \item \textcite{pachet2026generation} déplace l'évaluation des générateurs
+        musicaux de la qualité intrinsèque du résultat vers la qualité de
+        l'interaction et l'appropriation créative ; l'effet IKEA y sert à penser
+        des systèmes qui « font avec » leur utilisateur.
+  \item \textcite{pachet2027virtuosite}, à paraître chez Hermann, analyse les
+        formes de virtuosité et introduit la difficultuosité ainsi que la
+        chalépodoxie.
+  \item \textcite{pachet2026impossibilite} examine les obstacles scientifiques
+        et conceptuels à l'idée de créer du nouveau ; le cas des canaris y sert à
+        formuler la difficultuosité comme relation entre geste perçu, compétence
+        corporelle latente et coût supposé de la production.
+  \item \textcite{pachet2026markov} synthétise les travaux sur la modélisation
+        markovienne et la génération contrôlée par contraintes.
+  \item \textcite{pachet2026biases}, dans sa version longue soumise à NeurIPS,
+        distingue le conditionnement exact de la distribution produite par les
+        procédures tractables et établit des résultats de difficulté sur le MAP,
+        la normalisation et certaines approximations.
+  \item \textcite{pachet2026tonalparsimony} ordonne lexicographiquement continuité
+        locale et compacité globale de l'analyse harmonique ; les cas
+        d'anti-compression en font un cas réflexif de divergence entre objectif
+        formel et différence musicale pertinente.
+  \item \textcite{pachet2011markov}, \textcite{barbieri2012lyrics} et
+        \textcite{papadopoulos2016flowcomposer} construisent progressivement le
+        couplage entre probabilités stylistiques, contraintes globales et contrôle
+        du compositeur.
+  \item \textcite{papadopoulos2014avoiding} et
+        \textcite{papadopoulos2016nonplagiaristic} établissent que l'ordre de
+        Markov ne borne pas la longueur effectivement copiée et rendent la
+        non-copie explicitement contrôlable.
+  \item \textcite{ghedini2015flowmachines} et
+        \textcite{pachet2017variations} opposent la texture statistique à la
+        structure imposée et rendent visible la puissance autant que la limite du
+        \emph{templagiarism}.
+  \item \textcite{pachet2021assisted} tire des projets Flow Machines de nouvelles
+        catégories du nouveau.
+  \item \textcite{pachet2018oreille} décrit l'ontogenèse d'une oreille musicale
+        et fournit les concepts attentionnels mobilisés ici.
+  \item \textcite{montecchio2020skipping} relie les profils temporels de
+        skipping à la structure musicale ; ce travail mené à Spotify constitue
+        un cas réflexif privilégié pour penser la poursuite et l'abandon de
+        l'attention.
+  \item \textcite{milipachet1995regularity} distingue, pour la textualisation
+        des traces de preuve de Cyc, la régularité tautologique, l'irrégularité
+        arbitraire et l'irrégularité structurée qui révèle une propriété ou un
+        concept manquant. Ce critère local constitue un antécédent de la
+        déviation explicable défendue dans la thèse.
+  \item \textcite{pachet2012virtuosity} distribue la virtuosité entre une
+        texture markovienne incorporée et une partition intentionnelle de
+        décisions prises au niveau du temps musical. L'« ennui markovien » et
+        les transformations qui le rompent relient continuité et rupture, sans
+        que le modèle computationnel vaille à lui seul comme preuve cognitive.
+  \item \textcite{martin2016creativeprocess} distingue jugement propre et
+        consensus, mesure l'effet sélectif du feedback et montre que les juges
+        préfèrent les compositions issues d'un niveau d'expérience voisin du leur.
+  \item \textcite{jones2009stimulating} décrit le feedback computationnel comme
+        une déformation réglée entre répétition et étrangeté, capable d'ouvrir de
+        nouvelles directions d'exploration.
+  \item \textcite{pachet2008machines} présente les systèmes réflexifs comme des
+        machines favorisant la sortie de soi, et les objets intéressants comme
+        effets secondaires d'une interaction avec une image imparfaite du sujet.\par
+  \item \textcite{aucouturier2002similarity} distingue la validité d'une mesure
+        de son utilité et situe un effet Aha dans la contradiction entre
+        similarité timbrale et attente textuelle.
+  \item \textcite{pachetroy2008hitsong} et \textcite{pachet2011hitsong}
+        établissent les limites de la prédiction de popularité et reconstruisent
+        la cible comme produit conjoint de la forme, de l'exposition et de
+        l'influence sociale ; le chapitre discute aussi le cas des trilles
+        artificiellement difficiles chez les canaris.
+  \item \textcite{lerch2011closedloop} montre, dans un protocole distinct sur les
+        appels de femelles canaris, que l'interaction contingente suscite davantage
+        de vocalisations que le playback des mêmes stimuli.
+  \item \textcite{pachet2006creativity} définit la créativité comme le sentiment
+        situé de produire quelque chose de nouveau et d'intéressant et déplace
+        l'unité d'analyse vers le couple humain--machine.
+  \item \textcite{pachet2006reflective} précise l'échafaudage de complexité, le
+        déplacement de l'attention vers le sujet et l'intérêt soutenu dans les
+        systèmes musicaux réflexifs.
+  \item \textcite{pachet2004cybernetic} et
+        \textcite{pachet2006interactionsreflexives} déplacent explicitement le
+        critère du matériau cohérent vers l'interaction intéressante ou
+        « marrante », dont la qualité peut compter davantage que le produit.
+  \item \textcite{pachet2004childrenreflect} et
+        \textcite{addessi2005experiments} observent chez de jeunes enfants
+        l'apprentissage des règles implicites, les désajustements, les temps morts
+        et la reprise créative d'erreurs dans le dialogue avec le Continuator.
+  \item \textcite{addessi2006flowmachine} propose une grille comportementale du
+        flow et compare les conditions avec et sans système, sous les limites d'un
+        petit échantillon exploratoire.
+  \item \textcite{pachet2004flowmachines} décrit l'attention, le flow et le miroir
+        dynamique dans les interactions avec le Continuator.
+  \item \textcite{pachet2004reification} fait des exemples nourriciers et de la
+        résistance des usages une condition de fécondité des modèles.
+  \item \textcite{pachet2002continuatorinteraction} rapporte l'effet Aha, le
+        contrôle intime et la conservation de régions musicales jugées
+        intéressantes pendant l'interaction.
+  \item \textcite{pachet2000melodie}, repris sous une forme éditoriale ultérieure
+        par \textcite{pachet2006clefs}, propose une première modélisation objective
+        des mélodies intéressantes dont la thèse examine les limites relationnelles.
+  \item \textcite{pachet1999active} déplace l'accès musical de l'item isolé vers
+        des parcours et des variations préservant des invariants sémantiques.
+  \item \textcite{pachet1999programs} construit les programmes musicaux comme un
+        compromis contraint entre répétition et surprise, continuité locale et
+        variété globale.
+  \item \textcite{pachet1999surprising} distingue l'inattendu brut d'une surprise
+        que l'auditeur peut reconstruire depuis des attentes et des règles acquises.
+\end{itemize}
+
+\printbibliography[keyword={francois-pachet},title={Travaux de François Pachet}]
+\printbibliography[notkeyword={francois-pachet},title={Autres références}]
+
+\end{document}

@@ -20,6 +20,16 @@ utilisables par la thèse.
 
 ## Sources externes intégrées
 
+### Valéry et le travail de l'attention
+
+La lecture ciblée de la *Première leçon du cours de poétique* et de *La liberté de
+l'esprit*, p. 14–15 et 190 des PDF de l'UQAM, nourrit la Défense (§ 2.6) et
+`idea_0166`. La première page de l'article de Régine Pietra donne la référence
+de la formule rappelée par l'auteur le 5 décembre 2026 (*Œuvres*, t. II,
+p. 1521). Deux index HathiTrust la situent p. 1519. La note
+`docs/notes/interet-spontane-volonte-exemples.md` consigne les passages repérés
+et le contexte immédiat qui reste à vérifier dans la Pléiade.
+
 ### Prolifération des contenus et intérêts réels
 
 La note `docs/notes/proliferation-contenus-interessants.md` conserve la proposition

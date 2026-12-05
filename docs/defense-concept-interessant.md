@@ -10,6 +10,7 @@
 > Même date : intérêt et volonté (§ 2.6), usages ordinaires (§ 2.3) et cas Lassalle (§ 3.3).
 > Filiation explicitée : continuer le programme de Pascal sur le divertissement (§ 1.1).
 > Précision du 29 septembre 2026 : reconstruction explicative d'un problème et critères de fécondité (§ 4.4), sans modification de D.
+> Ajout du 5 décembre 2026 sur Valéry, l'importance et le travail de l'attention (§ 2.6).
 
 Le [plan d'action](../projet-these/PLAN_ACTION_DEMONSTRATION.md) porte les décisions,
 l'architecture de rédaction et le travail restant. Le
@@ -330,6 +331,47 @@ Ces distinctions précisent O12 sans la résoudre. La spontanéité ne devient p
 condition nécessaire de D : une activité prescrite peut devenir intéressante. Il faut
 décrire séparément les opérations réalisées, les raisons de s'y engager et la manière
 dont la rencontre entraîne ou non leur poursuite.
+
+#### Valéry et le travail de l'attention
+
+« Ce qui m'intéresse le plus n'est pas du tout ce qui m'importe le plus. » Régine
+Pietra cite cette phrase de Valéry d'après les *Œuvres*, t. II, avec un renvoi à la
+p. 1521. La recherche dans deux exemplaires numérisés l'indexe p. 1519. Pietra lit
+dans la formule un écart entre l'attrait passager d'une nouveauté et la recherche
+constante que Valéry mène dans les *Cahiers* sur le fonctionnement de son esprit.
+La surprise peut détourner l'attention de cette recherche. Le travail des *Cahiers*
+reprend jour après jour les mêmes difficultés et ouvre parfois de nouvelles voies.
+[Régine Pietra, p. 101](https://www.jstor.org/stable/44858341),
+[repérage dans les exemplaires](notes/interet-spontane-volonte-exemples.md#pagination-et-voisinage-du-fragment).
+
+L'objection se précise dans *La liberté de l'esprit*. Les nouvelles les plus vives
+peuvent absorber le temps et l'attention que le lecteur aurait donnés à un livre
+qui demande des reprises. Le fait qu'une chose éveille ma curiosité me renseigne
+sur son pouvoir d'attraction, tandis que le choix de lui consacrer du temps engage
+un jugement sur ce qui compte pour moi. [*La liberté de l'esprit*, p. 190 du PDF](https://classiques.uqam.ca/classiques/Valery_paul/regards_monde_actuel_autres_essais/valery_regards_monde_actuel.pdf#page=190).
+
+Dans la *Première leçon du cours de poétique*, Valéry décrit deux manières de
+travailler sur une page qu'on doit écrire ou qu'on veut comprendre. Tantôt la tâche
+même incite à la poursuivre, au point d'atténuer la fatigue ressentie. Tantôt tenir
+la direction coûte de plus en plus, et l'effort doit s'appuyer sur des raisons
+de plus en plus éloignées de l'objet. La volonté peut maintenir les conditions
+du travail. Le résultat espéré a parfois besoin d'un temps de relâche pour surgir.
+[*Première leçon du cours de poétique*, p. 14–15 du PDF](https://classiques.uqam.ca/classiques/Valery_paul/varietes/Lecon_1_esthetique_Var_V/cours_de_poetique.pdf#page=14).
+
+**Notre réponse.** L'intérêt manifeste une possibilité naturelle de l'esprit de
+concentrer son attention sur quelque chose et d'y trouver de quoi poursuivre son
+activité. Une curiosité de passage peut s'épuiser avec la nouveauté. Dans *Honey Pie*,
+le détour harmonique ouvre une question qui fait revenir au morceau, chercher les
+accords et réécouter autrement. L'attrait spontané peut ainsi mettre l'esprit au
+travail, et les découvertes faites en travaillant peuvent renouveler l'intérêt. Le
+même passage est possible lorsqu'on commence par devoir et qu'une difficulté finit
+par devenir une question qu'on se pose soi-même. [Dossier *Honey Pie*](notes/honey-pie-jotney.md).
+
+L'écart signalé par Valéry subsiste. L'intérêt peut soutenir un effort exigeant
+tout en laissant ouverte la question de savoir à quoi il importe de consacrer son
+temps. Cette distinction permet de reconnaître le travail qui se fait dans une
+activité de loisir et de comprendre comment un divertissement devient parfois une
+enquête. [Repérage des sources](notes/interet-spontane-volonte-exemples.md#valéry-et-le-travail-de-lattention).
 
 ## 3. Attester une construction sans circularité
 
@@ -788,6 +830,9 @@ La spontanéité, le plaisir et le volontariat ne sont donc pas des critères d�
 une analyse réellement constructive reste sans intérêt pour le sujet. Décrire
 séparément ses opérations, ses raisons de poursuivre et son appréciation, sans
 déduire l'intérêt de la seule réussite ou de la durée du travail.
+Le [passage sur Valéry](#valéry-et-le-travail-de-lattention) invite à examiner
+à quel moment une difficulté de la tâche devient une question que le sujet
+reprend de lui-même.
 
 **Révision possible.** Si le contre-exemple résiste, restreindre D à une condition
 nécessaire ou à une famille de relations intéressantes, ou chercher une condition

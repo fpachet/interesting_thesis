@@ -420,6 +420,7 @@ concurrents de `idea_0131`.
 | Problème | Auteurs ou textes | Cartes à tester |
 | --- | --- | --- |
 | intérêt et attention | William James, John Dewey, Ralph Barton Perry, Silvan Tomkins | `0118`, `0123`, `0132` |
+| intérêt, importance et poursuite d'un travail | Valéry, [*Première leçon du cours de poétique* et textes associés](../notes/interet-spontane-volonte-exemples.md#valéry-et-le-travail-de-lattention) | `0166`, `0123` |
 | jugement esthétique | Kant, Frank Sibley, Stanley Cavell, Nelson Goodman | `0108`, `0116`, `0131`, `0132` |
 | beau, nouveauté et modernité | Adorno, Benjamin, Schlegel, Ngai | `0005`, `0108`, `0131` |
 | ennui et stimulation | Schopenhauer, Kierkegaard, Heidegger | `0004`, `0122`, `0124` |

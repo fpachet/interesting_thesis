@@ -19,7 +19,7 @@ donc pas encore la maturité rédactionnelle.
 | Matrice des rivaux | Première version disponible | Reconstruire les positions fortes et argumenter les verdicts |
 | Objections | Douze objections dans la Défense, dont O12 construction sans intérêt | Traiter O12 en priorité, sans tenir O2/O7 pour résolues |
 | Cas musicaux et scientifiques | Sources et cartes disponibles | Produire des analyses suivies avec contre-épreuves |
-| Projet bilingue | V15 locale compilée et archivée ; consolidation centrale post-V15 | Reprendre le lot consolidé dans une prochaine version après révision argumentative |
+| Projet bilingue | V16 sur Valéry et le travail de l'attention | Reprendre les autres développements consolidés après révision argumentative |
 
 La [Défense](../docs/defense-concept-interessant.md) porte le contenu courant.
 La [matrice](../docs/matrice-tests-interessant.md), le [but](BUT_DE_LA_THESE.md)
@@ -123,6 +123,16 @@ Travail restant : confronter une reconstruction de *Honey Pie* à des variantes
 contrôlées ; distinguer sélectivité, reconstructibilité et intérêt dans le protocole
 de génération. Cette précision ne résout pas O12 et n'en change pas la priorité.
 
+### Ajout du 5 décembre 2026 sur Valéry et le travail de l'attention
+
+La V16 intègre dans les deux langues la distinction entre ce qui importe assez
+pour qu'on s'y consacre et ce qui suscite une question qui donne envie de poursuivre.
+La pagination et le contexte immédiat de la formule dans les *Œuvres*, t. II,
+restent à vérifier sur l'imprimé. Le développement est dans la
+[Défense, § 2.6](../docs/defense-concept-interessant.md#valéry-et-le-travail-de-lattention),
+avec les références et l'écart de pagination dans la
+[note de source](../docs/notes/interet-spontane-volonte-exemples.md#pagination-et-voisinage-du-fragment).
+
 ### Livrable demandé, différé : « thèse dans l'état présent »
 
 Préparer ultérieurement un manuscrit français continu qui rassemble les passages
@@ -174,7 +184,7 @@ de définition. La proposition reste :
 sans circularité, ou reconnaît explicitement la restriction qu'il impose. La précision
 des notes supprimées dans *Honey Pie* n'est pas un préalable à ce travail.
 
-Appuis prioritaires : idea_0123, idea_0118, idea_0160, idea_0084, idea_0124 et les
+Appuis prioritaires : idea_0123, idea_0118, idea_0160, idea_0084, idea_0124, idea_0166 et les
 objections O2, O7 et O12 de la Défense.
 
 ## Les quatre étapes du cycle

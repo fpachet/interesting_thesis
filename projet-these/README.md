@@ -8,11 +8,11 @@ que leurs instantanés historiques.
 Les trois documents actifs du projet sont :
 
 1. [Définition et défense](../docs/defense-concept-interessant.md) : contenu
-   conceptuel courant et arguments, y compris les développements post-V15.
+   conceptuel courant et arguments, y compris les développements en cours.
 2. [Plan d'action](PLAN_ACTION_DEMONSTRATION.md) : décisions, architecture,
    avancement et étapes à franchir.
 3. [Projet français](projet-these-fr.tex) : présentation pour un lecteur,
-   actualisée par étapes significatives ; actuellement V15.
+   actualisée par étapes significatives. La version courante est la V16.
 
 L'anglais (`projet-these-en.tex`) est une adaptation du français lors de la préparation
 d'une version bilingue. La version courte (`projet-these-court-fr.tex`) est adaptée
@@ -127,6 +127,12 @@ présenter les variantes proposées comme des observations déjà réalisées.
 Le [dossier musical](../docs/notes/honey-pie-jotney.md) conserve les sources,
 la réduction notée et les vérifications restant à faire.
 
+La V16 intègre la distinction de Valéry entre ce qui intéresse et ce qui importe.
+Elle examine comment une tâche soutient l'attention par ce que le sujet y découvre
+et comment un intérêt peut se former au cours d'un travail commencé par devoir.
+La [note sur Valéry](../docs/notes/interet-spontane-volonte-exemples.md#valéry-et-le-travail-de-lattention)
+consigne les références et la pagination à vérifier.
+
 ## Cycle d'une nouvelle version
 
 1. Réviser `projet-these-fr.tex` à partir d'un lot argumenté, puis adapter
@@ -166,6 +172,7 @@ La V8 conserve cette correspondance et ajoute son propre triplet d'instantanés
 `projet-these-v14-{fr,en}.tex` et `references-v14.bib`. La V15 est archivée dans
 `projet-these-v15-{fr,en}.tex` et `references-v15.bib` ; son
 [audit](../docs/audit-honey-pie-v15-2026-09-08.md) consigne l'intégration de l'essai.
+La V16 est archivée dans `projet-these-v16-{fr,en}.tex` et `references-v16.bib`.
 
 ## Compilation
 

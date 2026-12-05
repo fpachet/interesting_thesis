@@ -23,6 +23,14 @@ Il distingue les références déjà entrées dans BibTeX, les textes encore à 
 les sources historiques dont l'édition précise doit être établie avant
 intégration.
 
+Les références sur Valéry comprennent les *Œuvres* dans l'édition de Jean Hytier
+(`valery1960oeuvres2`), le fac-similé des *Cahiers* (`valery1957cahiersfacsimile`),
+la *Première leçon du cours de poétique* (`valery1944premierelecon`) et *La liberté
+de l'esprit* (`valery1945liberteesprit`). Pietra et Sunaba ont servi à repérer les
+passages des *Œuvres*. L'épigraphe de Malaparte fournit une variante de la formule.
+Le niveau de vérification de chaque passage est précisé dans la
+[note sur Valéry](../docs/notes/interet-spontane-volonte-exemples.md#valéry-et-le-travail-de-lattention).
+
 ## Règles de maintenance
 
 1. Ajouter une entrée BibTeX lorsqu'une source devient effectivement utile à une

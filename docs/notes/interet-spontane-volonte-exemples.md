@@ -69,3 +69,55 @@ explication disponible (`idea_0160`). Aucun nouveau visionnage n'est revendiqué
 
 Les développements conceptuels se trouvent dans les cartes ; cette note conserve leur
 provenance et le niveau de vérification des exemples.
+
+## Valéry et le travail de l'attention
+
+Le 5 décembre 2026, l'auteur propose de rapprocher sa distinction entre intérêt et
+volonté d'une formule de Valéry rappelée de mémoire. La formulation « Ce qui
+m'intéresse le plus n'est pas du tout ce qui m'importe le plus » est attestée dans
+le titre et à la première page de l'article de Régine Pietra, *Bulletin des études
+valéryennes*, nº 96/97, 2004, p. 101–110. Pietra renvoie aux *Œuvres*, t. II, éd.
+Jean Hytier, Gallimard, « Bibliothèque de la Pléiade », 1960, p. 1521
+(`pietra2004interesse`, `valery1960oeuvres2`). La page
+101 de Pietra a été lue dans l'aperçu JSTOR. La page de la Pléiade reste à collationner.
+Pietra rapproche la formule du travail par lequel Valéry reprend et creuse dans ses
+*Cahiers* les questions qu'il se pose sur le fonctionnement de son esprit. Elle
+l'oppose à la surprise susceptible de perturber cette recherche et renvoie à
+*Cahiers*, XII, p. 606, XXIX, p. 416 et VI, p. 756, dans l'édition en fac-similé
+du CNRS (`valery1957cahiersfacsimile`). [Première page de l'article de Régine Pietra](https://www.jstor.org/stable/44858341).
+
+Une formulation voisine, « Ce qui m'intéresse n'est pas toujours ce qui m'importe »,
+est attribuée à Valéry en épigraphe par Curzio Malaparte (`malaparte2010pelle`). [Épigraphe de *La pelle*](https://www.rodoni.ch/A9/malaparte-pelle.pdf#page=5).
+
+La *Première leçon du cours de poétique* (1937), publiée dans *Variété V* (1944,
+p. 295–322, `valery1944premierelecon`), fournit un appui direct pour la distinction entre la tâche qui donne
+elle-même l'impulsion de la poursuivre et celle dont on maintient péniblement la
+direction. Valéry décrit les deux régimes à propos de la production et de la
+réception de l'œuvre, et souligne les limites du commandement volontaire sur
+l'esprit. Ce rapprochement avec la formule reprise par Pietra relève de la lecture
+proposée dans la Défense. [Texte de Valéry, p. 14–15 du PDF](https://classiques.uqam.ca/classiques/Valery_paul/varietes/Lecon_1_esthetique_Var_V/cours_de_poetique.pdf#page=14).
+
+Dans *La liberté de l'esprit* (`valery1945liberteesprit`), Valéry prend pour exemple la presse quotidienne.
+La multiplication de nouvelles d'un intérêt immédiat absorbe, selon lui, le temps
+disponible et disperse l'attention qu'exigerait la lecture d'un livre. [*Regards sur le monde actuel et autres essais*, p. 190 du PDF](https://classiques.uqam.ca/classiques/Valery_paul/regards_monde_actuel_autres_essais/valery_regards_monde_actuel.pdf#page=190).
+
+### Pagination et voisinage du fragment
+
+La recherche plein texte de HathiTrust situe la formule au feuillet numérisé 1523,
+étiqueté p. 1519, dans les exemplaires de Michigan et de Purdue du tome II. La
+phrase entière a été retrouvée dans l'index de Purdue et ses deux membres dans
+celui de Michigan. Ce repère diffère de la p. 1521 indiquée par Pietra. Le catalogue
+critique situe ces pages dans les notes de Hytier à *Mauvaises pensées et autres*.
+Les deux exemplaires sont accessibles à la recherche seule. La pagination imprimée,
+le découpage des fragments et les phrases immédiatement adjacentes restent à vérifier
+sur la page. [Michigan](https://babel.hathitrust.org/cgi/pt?id=mdp.39015004108232),
+[Purdue](https://babel.hathitrust.org/cgi/pt?id=pur1.32754060625583),
+[catalogue critique](https://v-assets.cdnsw.com/fs/Valery/ga3xk-Pleiade3-fevrier-2025VALERY.pdf#page=5).
+
+Dans l'exemplaire de Michigan, la recherche de « plaisir de penser pour penser »
+donne le feuillet suivant, étiqueté p. 1520. Masumi Sunaba cite ce passage sous le
+titre « Concerto pour cerveau seul » et donne la p. 1521 (`sunaba2012oeuvres`). Valéry y compare le libre
+exercice de la pensée au mouvement d'un nageur. Il décrit le plaisir de former des
+figures mentales sans chercher à les appliquer. Ce voisinage donne un autre appui
+à l'idée qu'une activité de pensée peut se soutenir par son exercice même.
+[Masumi Sunaba, p. 141](https://fileserver-az.core.ac.uk/download/pdf/49284246.pdf#page=143).

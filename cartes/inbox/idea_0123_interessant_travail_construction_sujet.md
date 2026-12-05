@@ -247,6 +247,10 @@ Ce cas met à l'épreuve la suffisance de la construction, tandis que la contemp
 sans transformation attestable met à l'épreuve sa nécessité. Aucune condition de
 spontanéité, de plaisir ou de volontariat n'est ajoutée à la définition à ce stade.
 
+Pour examiner ce cas, décrire ce qui décide le sujet à commencer et ce qui lui
+donne ensuite une raison de poursuivre. Une tâche importante peut faire apparaître
+en cours de travail une question qui entraîne l'exploration. [Carte sur l'intérêt spontané et l'attention volontaire](idea_0166_interet_spontane_attention_volontaire.md#valéry-et-ce-qui-fait-poursuivre-le-travail).
+
 ## Continuer le programme de Pascal
 
 La conception constructive s'inscrit dans le prolongement du programme de Pascal
